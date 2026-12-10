@@ -1,0 +1,720 @@
+{
+ "H3_16A_real": {
+  "team": "16A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_16A_none": {
+  "team": "16A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_16C_real": {
+  "team": "16C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_16C_none": {
+  "team": "16C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_8A_real": {
+  "team": "8A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_8A_none": {
+  "team": "8A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_8C_real": {
+  "team": "8C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_8C_none": {
+  "team": "8C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_4A_none": {
+  "team": "4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_4C_none": {
+  "team": "4C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_2A_real": {
+  "team": "2A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_2A_none": {
+  "team": "2A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_2C_real": {
+  "team": "2C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H3_2C_none": {
+  "team": "2C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "none",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H1_4A_b15": {
+  "team": "4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_under",
+   "mow_above"
+  ]
+ },
+ "H1_4A_b30": {
+  "team": "4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 3000.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_under",
+   "mow_above"
+  ]
+ },
+ "H1_4B_b15": {
+  "team": "4B",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_under",
+   "mow_above"
+  ]
+ },
+ "H1_4B_b30": {
+  "team": "4B",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 3000.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_under",
+   "mow_above"
+  ]
+ },
+ "H1_4C_b15": {
+  "team": "4C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_under",
+   "mow_above"
+  ]
+ },
+ "H1_4C_b30": {
+  "team": "4C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 3000.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_under",
+   "mow_above"
+  ]
+ },
+ "H1_4C2_b15": {
+  "team": "4C2",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_above"
+  ]
+ },
+ "H1_4C2_b30": {
+  "team": "4C2",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 3000.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_above"
+  ]
+ },
+ "H1_4A_6h": {
+  "team": "4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H1_4C_6h": {
+  "team": "4C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H1_eq_12A": {
+  "team": "12A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H1_eq_1C": {
+  "team": "1C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_8A_real": {
+  "team": "8A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_8A_perfect": {
+  "team": "8A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "perfect",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_6A_2Ar_real": {
+  "team": "6A+2Ar",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_6A_2Ar_perfect": {
+  "team": "6A+2Ar",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "perfect",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_8C_real": {
+  "team": "8C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_8C_perfect": {
+  "team": "8C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "perfect",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_6C_2Cr_real": {
+  "team": "6C+2Cr",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H2_6C_2Cr_perfect": {
+  "team": "6C+2Cr",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "perfect",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H5_6A": {
+  "team": "6A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_above"
+  ]
+ },
+ "H5_2D_4A": {
+  "team": "2D+4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H5_1E_4A": {
+  "team": "1E+4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H5_2C2_4A": {
+  "team": "2C2+4A",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq",
+   "mow_above"
+  ]
+ },
+ "H5_3A_1F": {
+  "team": "3A+1F",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H5_4A_2C": {
+  "team": "4A+2C",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H4_4C_t320": {
+  "team": "4C:thermal_320",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H4_4C_t640": {
+  "team": "4C:thermal_640",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H4_4C_t1280": {
+  "team": "4C:thermal_1280",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H4_4A_t320": {
+  "team": "4A:thermal_320",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H4_4A_t640": {
+  "team": "4A:thermal_640",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ },
+ "H4_8A_t320": {
+  "team": "8A:thermal_320",
+  "tmax": 1200,
+  "base": "alt",
+  "base_dx": 1500.0,
+  "radio": "halow",
+  "comm": "real",
+  "modes": [
+   "blank",
+   "real"
+  ],
+  "pols": [
+   "rule",
+   "ro_xcraq"
+  ]
+ }
+}

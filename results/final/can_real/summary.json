@@ -1,0 +1,8544 @@
+{
+ "ref": "rule,ro_xcraq",
+ "pos_dt": 300,
+ "summary": {
+  "fin_N3R1": {
+   "connected": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1647.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -4.5,
+      "se": 1.4999999999999998,
+      "n": 2
+     },
+     "ref_diff": -4.5,
+     "ref_diff_se": 1.4999999999999998,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": -1.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 22.5,
+     "se": 3.4999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": 5.5,
+      "se": 8.499999999999998,
+      "n": 2
+     },
+     "ref_diff": 5.5,
+     "ref_diff_se": 8.499999999999998,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 530.5,
+     "se": 153.49999999999997,
+     "n": 2,
+     "vs_rule": {
+      "diff": 189.0,
+      "se": 217.99999999999997,
+      "n": 2
+     },
+     "ref_diff": 189.0,
+     "ref_diff_se": 217.99999999999997,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 386.5,
+     "se": 9.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 52.5,
+      "se": 66.5,
+      "n": 2
+     },
+     "ref_diff": 52.5,
+     "ref_diff_se": 66.5,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 154.0,
+     "se": 11.999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 17.0,
+      "se": 5.0,
+      "n": 2
+     },
+     "ref_diff": 17.0,
+     "ref_diff_se": 5.0,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 150.0,
+     "se": 10.999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 16.0,
+      "se": 2.9999999999999996,
+      "n": 2
+     },
+     "ref_diff": 16.0,
+     "ref_diff_se": 2.9999999999999996,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1642.5,
+     "se": 3.4999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": 5.5,
+      "se": 8.499999999999998,
+      "n": 2
+     },
+     "ref_diff": 5.5,
+     "ref_diff_se": 8.499999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1647.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -4.5,
+      "se": 1.4999999999999998,
+      "n": 2
+     },
+     "ref_diff": -4.5,
+     "ref_diff_se": 1.4999999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1657.5,
+     "se": 11.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -24.5,
+      "se": 21.5,
+      "n": 2
+     },
+     "ref_diff": -24.5,
+     "ref_diff_se": 21.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "mow_above": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1642.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -10.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": -10.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -1.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 22.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 5.0,
+      "se": 5.0,
+      "n": 2
+     },
+     "ref_diff": 5.0,
+     "ref_diff_se": 5.0,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 2531.5,
+     "se": 39.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2190.0,
+      "se": 25.0,
+      "n": 2
+     },
+     "ref_diff": 2190.0,
+     "ref_diff_se": 25.0,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 431.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 97.0,
+      "se": 56.99999999999999,
+      "n": 2
+     },
+     "ref_diff": 97.0,
+     "ref_diff_se": 56.99999999999999,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 64.5,
+     "se": 12.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -72.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": -72.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 63.0,
+     "se": 11.999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -71.0,
+      "se": 4.0,
+      "n": 2
+     },
+     "ref_diff": -71.0,
+     "ref_diff_se": 4.0,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1642.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 5.0,
+      "se": 5.0,
+      "n": 2
+     },
+     "ref_diff": 5.0,
+     "ref_diff_se": 5.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1642.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -10.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": -10.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1642.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -40.0,
+      "se": 10.0,
+      "n": 2
+     },
+     "ref_diff": -40.0,
+     "ref_diff_se": 10.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "mow_under": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1630.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -21.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -21.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -1.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 10.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -6.5,
+      "se": 4.5,
+      "n": 2
+     },
+     "ref_diff": -6.5,
+     "ref_diff_se": 4.5,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 257.0,
+     "se": 6.999999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -84.5,
+      "se": 57.5,
+      "n": 2
+     },
+     "ref_diff": -84.5,
+     "ref_diff_se": 57.5,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 257.0,
+     "se": 6.999999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -77.0,
+      "se": 50.0,
+      "n": 2
+     },
+     "ref_diff": -77.0,
+     "ref_diff_se": 50.0,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 79.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -57.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": -57.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 77.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -57.0,
+      "se": 8.0,
+      "n": 2
+     },
+     "ref_diff": -57.0,
+     "ref_diff_se": 8.0,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1630.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -6.5,
+      "se": 4.5,
+      "n": 2
+     },
+     "ref_diff": -6.5,
+     "ref_diff_se": 4.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1630.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -21.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -21.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1630.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -51.5,
+      "se": 10.499999999999998,
+      "n": 2
+     },
+     "ref_diff": -51.5,
+     "ref_diff_se": 10.499999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "rendezvous": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1640.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -11.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -11.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -1.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 20.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 3.5,
+      "se": 4.5,
+      "n": 2
+     },
+     "ref_diff": 3.5,
+     "ref_diff_se": 4.5,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 1342.0,
+     "se": 125.99999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": 1000.5,
+      "se": 61.5,
+      "n": 2
+     },
+     "ref_diff": 1000.5,
+     "ref_diff_se": 61.5,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 430.0,
+     "se": 1.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 96.0,
+      "se": 55.99999999999999,
+      "n": 2
+     },
+     "ref_diff": 96.0,
+     "ref_diff_se": 55.99999999999999,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 153.0,
+     "se": 5.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 16.0,
+      "se": 2.0,
+      "n": 2
+     },
+     "ref_diff": 16.0,
+     "ref_diff_se": 2.0,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 147.5,
+     "se": 3.4999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": 13.5,
+      "se": 4.5,
+      "n": 2
+     },
+     "ref_diff": 13.5,
+     "ref_diff_se": 4.5,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1640.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 3.5,
+      "se": 4.5,
+      "n": 2
+     },
+     "ref_diff": 3.5,
+     "ref_diff_se": 4.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1640.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -11.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -11.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1640.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -41.5,
+      "se": 10.499999999999998,
+      "n": 2
+     },
+     "ref_diff": -41.5,
+     "ref_diff_se": 10.499999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "returnrule": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1646.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -5.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": -5.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -1.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 26.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": 9.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": 9.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 839.0,
+     "se": 103.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 497.5,
+      "se": 167.5,
+      "n": 2
+     },
+     "ref_diff": 497.5,
+     "ref_diff_se": 167.5,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 426.0,
+     "se": 2.9999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": 92.0,
+      "se": 60.0,
+      "n": 2
+     },
+     "ref_diff": 92.0,
+     "ref_diff_se": 60.0,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 169.5,
+     "se": 10.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 32.5,
+      "se": 3.4999999999999996,
+      "n": 2
+     },
+     "ref_diff": 32.5,
+     "ref_diff_se": 3.4999999999999996,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 162.0,
+     "se": 10.999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 28.0,
+      "se": 2.9999999999999996,
+      "n": 2
+     },
+     "ref_diff": 28.0,
+     "ref_diff_se": 2.9999999999999996,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1646.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": 9.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": 9.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1646.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -5.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": -5.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1646.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -35.5,
+      "se": 15.499999999999998,
+      "n": 2
+     },
+     "ref_diff": -35.5,
+     "ref_diff_se": 15.499999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "rule": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "cost_min": {
+     "mean": 1652.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lost_real": {
+     "mean": 1.5,
+     "se": 0.5,
+     "n": 2
+    },
+    "false_dispatch": {
+     "mean": 17.0,
+     "se": 5.0,
+     "n": 2
+    },
+    "dets_false_real": {
+     "mean": 341.5,
+     "se": 64.5,
+     "n": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_n": {
+     "mean": 334.0,
+     "se": 56.99999999999999,
+     "n": 2
+    },
+    "rev_repeat": {
+     "mean": 137.0,
+     "se": 6.999999999999999,
+     "n": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 134.0,
+     "se": 8.0,
+     "n": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1637.0,
+     "se": 5.0,
+     "n": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1652.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1682.0,
+     "se": 10.0,
+     "n": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "rule_r": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1654.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 1.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 19.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 384.5,
+     "se": 36.49999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": 43.0,
+      "se": 27.999999999999996,
+      "n": 2
+     },
+     "ref_diff": 43.0,
+     "ref_diff_se": 27.999999999999996,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 375.5,
+     "se": 33.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 41.5,
+      "se": 23.499999999999996,
+      "n": 2
+     },
+     "ref_diff": 41.5,
+     "ref_diff_se": 23.499999999999996,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 162.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 25.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": 25.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 160.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 26.5,
+      "se": 7.5,
+      "n": 2
+     },
+     "ref_diff": 26.5,
+     "ref_diff_se": 7.5,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1639.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1654.5,
+     "se": 5.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1684.5,
+     "se": 15.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.5,
+      "se": 5.499999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.5,
+     "ref_diff_se": 5.499999999999999,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   }
+  },
+  "fin_N4R0": {
+   "connected": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1650.0,
+     "se": 5.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -3.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": -3.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 1.0,
+     "se": 1.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -0.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -0.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 20.0,
+     "se": 5.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.0,
+      "se": 5.999999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.0,
+     "ref_diff_se": 5.999999999999999,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 698.0,
+     "se": 374.99999999999994,
+     "n": 2,
+     "vs_rule": {
+      "diff": 126.0,
+      "se": 572.9999999999999,
+      "n": 2
+     },
+     "ref_diff": 126.0,
+     "ref_diff_se": 572.9999999999999,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 377.0,
+     "se": 54.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -22.0,
+      "se": 81.0,
+      "n": 2
+     },
+     "ref_diff": -22.0,
+     "ref_diff_se": 81.0,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 191.5,
+     "se": 16.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 19.5,
+      "se": 46.5,
+      "n": 2
+     },
+     "ref_diff": 19.5,
+     "ref_diff_se": 46.5,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 187.5,
+     "se": 14.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 19.0,
+      "se": 43.0,
+      "n": 2
+     },
+     "ref_diff": 19.0,
+     "ref_diff_se": 43.0,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1640.0,
+     "se": 5.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2.0,
+      "se": 5.999999999999999,
+      "n": 2
+     },
+     "ref_diff": 2.0,
+     "ref_diff_se": 5.999999999999999,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1650.0,
+     "se": 5.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -3.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": -3.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1670.0,
+     "se": 25.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -13.0,
+      "se": 9.0,
+      "n": 2
+     },
+     "ref_diff": -13.0,
+     "ref_diff_se": 9.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "mow_above": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1644.0,
+     "se": 2.9999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": -9.0,
+      "se": 2.9999999999999996,
+      "n": 2
+     },
+     "ref_diff": -9.0,
+     "ref_diff_se": 2.9999999999999996,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -1.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 24.0,
+     "se": 2.9999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": 6.0,
+      "se": 2.0,
+      "n": 2
+     },
+     "ref_diff": 6.0,
+     "ref_diff_se": 2.0,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 3423.5,
+     "se": 8.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 2851.5,
+      "se": 206.5,
+      "n": 2
+     },
+     "ref_diff": 2851.5,
+     "ref_diff_se": 206.5,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 431.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 32.0,
+      "se": 27.0,
+      "n": 2
+     },
+     "ref_diff": 32.0,
+     "ref_diff_se": 27.0,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 66.5,
+     "se": 8.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -105.5,
+      "se": 21.5,
+      "n": 2
+     },
+     "ref_diff": -105.5,
+     "ref_diff_se": 21.5,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 63.5,
+     "se": 8.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -105.0,
+      "se": 20.0,
+      "n": 2
+     },
+     "ref_diff": -105.0,
+     "ref_diff_se": 20.0,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1644.0,
+     "se": 2.9999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": 6.0,
+      "se": 2.0,
+      "n": 2
+     },
+     "ref_diff": 6.0,
+     "ref_diff_se": 2.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1644.0,
+     "se": 2.9999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": -9.0,
+      "se": 2.9999999999999996,
+      "n": 2
+     },
+     "ref_diff": -9.0,
+     "ref_diff_se": 2.9999999999999996,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1644.0,
+     "se": 2.9999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": -39.0,
+      "se": 12.999999999999998,
+      "n": 2
+     },
+     "ref_diff": -39.0,
+     "ref_diff_se": 12.999999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "mow_under": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1647.5,
+     "se": 6.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -5.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -5.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": -1.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 22.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 4.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": 4.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 426.0,
+     "se": 50.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -146.0,
+      "se": 148.0,
+      "n": 2
+     },
+     "ref_diff": -146.0,
+     "ref_diff_se": 148.0,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 402.0,
+     "se": 27.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 3.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 3.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 111.5,
+     "se": 8.499999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -60.5,
+      "se": 21.5,
+      "n": 2
+     },
+     "ref_diff": -60.5,
+     "ref_diff_se": 21.5,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 108.5,
+     "se": 6.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -60.0,
+      "se": 21.999999999999996,
+      "n": 2
+     },
+     "ref_diff": -60.0,
+     "ref_diff_se": 21.999999999999996,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1642.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 4.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": 4.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1647.5,
+     "se": 6.499999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -5.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -5.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1657.5,
+     "se": 16.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -25.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -25.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "rendezvous": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1659.5,
+     "se": 16.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 6.5,
+      "se": 10.499999999999998,
+      "n": 2
+     },
+     "ref_diff": 6.5,
+     "ref_diff_se": 10.499999999999998,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 2.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": 1.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": 1.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 14.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -3.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -3.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 1028.5,
+     "se": 157.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 456.5,
+      "se": 40.5,
+      "n": 2
+     },
+     "ref_diff": 456.5,
+     "ref_diff_se": 40.5,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 423.5,
+     "se": 7.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 24.5,
+      "se": 34.5,
+      "n": 2
+     },
+     "ref_diff": 24.5,
+     "ref_diff_se": 34.5,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 160.5,
+     "se": 22.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -11.5,
+      "se": 7.5,
+      "n": 2
+     },
+     "ref_diff": -11.5,
+     "ref_diff_se": 7.5,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 158.5,
+     "se": 21.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -10.0,
+      "se": 6.999999999999999,
+      "n": 2
+     },
+     "ref_diff": -10.0,
+     "ref_diff_se": 6.999999999999999,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1634.5,
+     "se": 1.4999999999999998,
+     "n": 2,
+     "vs_rule": {
+      "diff": -3.5,
+      "se": 0.5,
+      "n": 2
+     },
+     "ref_diff": -3.5,
+     "ref_diff_se": 0.5,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1659.5,
+     "se": 16.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 6.5,
+      "se": 10.499999999999998,
+      "n": 2
+     },
+     "ref_diff": 6.5,
+     "ref_diff_se": 10.499999999999998,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1709.5,
+     "se": 46.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 26.5,
+      "se": 30.499999999999996,
+      "n": 2
+     },
+     "ref_diff": 26.5,
+     "ref_diff_se": 30.499999999999996,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "returnrule": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 0.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": 0.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "cost_min": {
+     "mean": 1650.0,
+     "se": 6.999999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -3.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": -3.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_real": {
+     "mean": 0.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": -1.0,
+      "se": 0.0,
+      "n": 2
+     },
+     "ref_diff": -1.0,
+     "ref_diff_se": 0.0,
+     "n_pairs": 2
+    },
+    "false_dispatch": {
+     "mean": 25.0,
+     "se": 2.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 7.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": 7.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "dets_false_real": {
+     "mean": 1633.5,
+     "se": 64.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 1061.5,
+      "se": 133.49999999999997,
+      "n": 2
+     },
+     "ref_diff": 1061.5,
+     "ref_diff_se": 133.49999999999997,
+     "n_pairs": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_n": {
+     "mean": 430.5,
+     "se": 0.5,
+     "n": 2,
+     "vs_rule": {
+      "diff": 31.5,
+      "se": 27.5,
+      "n": 2
+     },
+     "ref_diff": 31.5,
+     "ref_diff_se": 27.5,
+     "n_pairs": 2
+    },
+    "rev_repeat": {
+     "mean": 155.0,
+     "se": 18.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -17.0,
+      "se": 11.999999999999998,
+      "n": 2
+     },
+     "ref_diff": -17.0,
+     "ref_diff_se": 11.999999999999998,
+     "n_pairs": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 149.0,
+     "se": 18.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": -19.5,
+      "se": 10.499999999999998,
+      "n": 2
+     },
+     "ref_diff": -19.5,
+     "ref_diff_se": 10.499999999999998,
+     "n_pairs": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1645.0,
+     "se": 2.0,
+     "n": 2,
+     "vs_rule": {
+      "diff": 7.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": 7.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1650.0,
+     "se": 6.999999999999999,
+     "n": 2,
+     "vs_rule": {
+      "diff": -3.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": -3.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1660.0,
+     "se": 16.999999999999996,
+     "n": 2,
+     "vs_rule": {
+      "diff": -23.0,
+      "se": 1.0,
+      "n": 2
+     },
+     "ref_diff": -23.0,
+     "ref_diff_se": 1.0,
+     "n_pairs": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0,
+     "vs_rule": {
+      "diff": null,
+      "se": null,
+      "n": 0
+     },
+     "ref_diff": null,
+     "ref_diff_se": null,
+     "n_pairs": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   },
+   "rule": {
+    "found": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "found_uncond": {
+     "mean": 0.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "T_min": {
+     "mean": 180.0,
+     "se": 0.0,
+     "n": 2
+    },
+    "cost_min": {
+     "mean": 1653.0,
+     "se": 5.999999999999999,
+     "n": 2
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lost_real": {
+     "mean": 1.5,
+     "se": 0.5,
+     "n": 2
+    },
+    "false_dispatch": {
+     "mean": 18.0,
+     "se": 1.0,
+     "n": 2
+    },
+    "dets_false_real": {
+     "mean": 572.0,
+     "se": 197.99999999999997,
+     "n": 2
+    },
+    "pos_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "etd_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lost_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "util_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "util_E": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pack_wait_h_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_self": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_other": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "missed_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "missed_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "reach_mass": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "fleet_usd": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_act_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_n": {
+     "mean": 399.0,
+     "se": 27.0,
+     "n": 2
+    },
+    "rev_repeat": {
+     "mean": 172.0,
+     "se": 30.0,
+     "n": 2
+    },
+    "rev_repeat_rej": {
+     "mean": 168.5,
+     "se": 28.499999999999996,
+     "n": 2
+    },
+    "rev_n_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_repeat_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_repeat_rej_blank": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min_cl0": {
+     "mean": 1638.0,
+     "se": 1.0,
+     "n": 2
+    },
+    "obj_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min_cl600": {
+     "mean": 1653.0,
+     "se": 5.999999999999999,
+     "n": 2
+    },
+    "obj_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min_cl1800": {
+     "mean": 1683.0,
+     "se": 16.0,
+     "n": 2
+    },
+    "obj_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_1000-2000m": {
+      "found": 0.0,
+      "se": null,
+      "n": 1
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       0.0,
+       0.0,
+       2
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       null,
+       null,
+       0
+      ],
+      "etd_rb_min": [
+       null,
+       null,
+       0
+      ]
+     }
+    }
+   }
+  }
+ }
+}

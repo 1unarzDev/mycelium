@@ -1,0 +1,68 @@
+{
+ "primary": "obj_act_rb_min",
+ "primary_def": "obj_act_rb / 60: etd_act_rb + V_MISS (1 - pos_act_T) + c_loss lost + c_fd FD (blank missions, simulator-truth POS curve); minutes, lower is better",
+ "method": "rule_r",
+ "boot": {
+  "B": 10000,
+  "seed": 0,
+  "level": 0.95,
+  "unit": "seed",
+  "cluster": "forest then seed"
+ },
+ "impute_worst": true,
+ "delta_min": 5.0,
+ "block_size": 12,
+ "primary_contrast": "rule_r@fin_N3R1 - mow_under@{fin_N3R1|fin_N4R0}",
+ "batches": {
+  "fin_lora": {
+   "planned_seeds": 48,
+   "kinds": {
+    "blank": {
+     "planned_jobs": 864,
+     "blocks": 4,
+     "blocks_complete": 0,
+     "analysed_seeds": 0,
+     "missing_jobs": 111,
+     "pending_errors": 0,
+     "failed_rerun": 0
+    }
+   }
+  },
+  "fin_real": {
+   "planned_seeds": 36,
+   "kinds": {
+    "real": {
+     "planned_jobs": 468,
+     "blocks": 3,
+     "blocks_complete": 0,
+     "analysed_seeds": 0,
+     "missing_jobs": 28,
+     "pending_errors": 0,
+     "failed_rerun": 0
+    }
+   }
+  }
+ },
+ "row_conflicts": 0,
+ "regimes": {},
+ "contrasts": [],
+ "plan_contrasts": [],
+ "plan": {},
+ "source": [
+  "/home/lunarz/optsearch/results/final/fin_lora",
+  "/home/lunarz/optsearch/results/final/fin_real"
+ ],
+ "input": {
+  "fin_lora": "ckpt_*.jsonl (missions.csv absent)",
+  "fin_real": "ckpt_*.jsonl (missions.csv absent)"
+ },
+ "n_rows": 1193,
+ "n_error_rows": 0,
+ "blocks": [
+  "finals_v1"
+ ],
+ "sets": [
+  "A",
+  "B"
+ ]
+}

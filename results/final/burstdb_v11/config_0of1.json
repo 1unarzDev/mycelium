@@ -1,0 +1,231 @@
+{
+ "argv": [
+  "results/scripts/eval_final.py",
+  "--preset",
+  "final",
+  "--tag",
+  "burstdb",
+  "--regimes-json",
+  "/root/w20/burstdb_regimes.json",
+  "--regimes",
+  "burstdb_halow_20,burstdb_halow_30,burstdb_halow_50,burstdb_lora_20,burstdb_lora_30,burstdb_lora_50",
+  "--pols",
+  "rule",
+  "--ref",
+  "rule",
+  "--extra-pols",
+  "",
+  "--frozen",
+  "/root/optsearch/results/tune/frozen",
+  "--no-bound",
+  "--seed0",
+  "660000",
+  "--seeds",
+  "8",
+  "--procs",
+  "24"
+ ],
+ "flags": {
+  "optsearch.plan.baselines.MOW_AT_IPP": true,
+  "optsearch.plan.greedy.CLAIMS_PER_NODE": true,
+  "optsearch.plan.greedy.CLAIMS_T0_CONTACT": true,
+  "optsearch.belief.team.TELEMETRY_PER_NODE": true,
+  "optsearch.plan.respond.XFER_PRICE": true,
+  "optsearch.plan.respond.REPORT_RELEASE": true,
+  "optsearch.plan.respond.RELAY_FILTER": true,
+  "optsearch.sim.engine.AIRTIME_SHARED": true,
+  "optsearch.sim.engine.TRANSIT_ONCE": true,
+  "optsearch.sim.engine.WX_HOLD_GUARD": true,
+  "optsearch.sim.engine.NEG_ENERGY_CLAMP": true
+ },
+ "pipe": {
+  "score": "v2",
+  "lead_value": true,
+  "rev_mem": null,
+  "recheck": false,
+  "mow_review_score": true,
+  "thr": 0.25
+ },
+ "frozen": [
+  "/root/optsearch/results/tune/frozen",
+  "best_mean_prm",
+  false
+ ],
+ "extra": {},
+ "regimes": {
+  "burstdb_halow_20": {
+   "team": "N3R1",
+   "tmax": 10800,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "radio_kw": {
+    "burst_db": 20.0
+   },
+   "name": "burstdb_halow_20"
+  },
+  "burstdb_halow_30": {
+   "team": "N3R1",
+   "tmax": 10800,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "radio_kw": {
+    "burst_db": 30.0
+   },
+   "name": "burstdb_halow_30"
+  },
+  "burstdb_halow_50": {
+   "team": "N3R1",
+   "tmax": 10800,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "radio_kw": {
+    "burst_db": 50.0
+   },
+   "name": "burstdb_halow_50"
+  },
+  "burstdb_lora_20": {
+   "team": "N3R1",
+   "tmax": 10800,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "lora",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "radio_kw": {
+    "burst_db": 20.0
+   },
+   "name": "burstdb_lora_20"
+  },
+  "burstdb_lora_30": {
+   "team": "N3R1",
+   "tmax": 10800,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "lora",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "radio_kw": {
+    "burst_db": 30.0
+   },
+   "name": "burstdb_lora_30"
+  },
+  "burstdb_lora_50": {
+   "team": "N3R1",
+   "tmax": 10800,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "lora",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "radio_kw": {
+    "burst_db": 50.0
+   },
+   "name": "burstdb_lora_50"
+  }
+ },
+ "pols": [
+  "rule"
+ ],
+ "seeds": [
+  660000,
+  660007
+ ],
+ "knobs": {
+  "rule": [
+   {
+    "v_under": 1.9365,
+    "v_above": 9.464,
+    "spacing_under": 32.2198,
+    "spacing_above": 51.7119,
+    "w_under": 0.6713,
+    "switch_s": 64.7247,
+    "claim_disc": 0.0,
+    "t_exp": 0.9952,
+    "rtb_margin": 1.2409,
+    "p_confirm_lead": 0.7589,
+    "lead_r": 1230.0898,
+    "confirm_v": 1.2594,
+    "relay_r": 764.8234,
+    "thr": 0.1,
+    "c_haz": 0.0195,
+    "lam": 0.429
+   },
+   "frozen:rule:best_mean_prm"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+## LoRa O4: real − perfect (obj_act min; POS per 1000)
+| connected@N3R1 | +18.04 [+5.843, +33.14] (n 43) | -13.04 [-22.55, -5.994] (n 43) |
+| mow_under@N3R1 | +0.2893 [-5.043, +5.455] (n 48) | -0.3733 [-2.308, +1.941] (n 48) |
+| rendezvous@N3R1 | -1.121 [-5.713, +3.679] (n 42) | -0.5769 [-2.205, +0.9936] (n 42) |
+| returnrule@N3R1 | +2.714 [-3.826, +9.632] (n 42) | -0.566 [-3.6, +1.994] (n 42) |
+| rule@N3R1 | -1.294 [-6.003, +3.462] (n 42) | +0.5852 [-0.806, +1.96] (n 42) |
+| rule_r@N3R1 | -0.9093 [-5.401, +3.982] (n 38) | -0.08816 [-1.795, +1.459] (n 38) |
+| rendezvous@N4R0 | -1.861 [-5.055, +1.543] (n 36) | -0.4433 [-2.136, +1.188] (n 36) |
+| returnrule@N4R0 | +3.306 [-1.052, +7.655] (n 39) | -2.681 [-4.048, -1.347] (n 39) |
+| rule@N4R0 | +5.281 [-0.8658, +12.07] (n 39) | -2.968 [-5.805, -0.4082] (n 39) |
+## LoRa, real radio: rule_r − baselines
+| rule_r@N3R1 − rule@N3R1 | -21.99 [-26.42, -17.44] (n 39) | +14.29 [+11.94, +16.74] (n 39) |
+| rule_r@N3R1 − connected@N3R1 | -42.04 [-59.75, -28.11] (n 39) | +28.69 [+20.07, +39.92] (n 39) |
+| rule_r@N3R1 − rendezvous@N3R1 | -26.62 [-32.93, -20.64] (n 39) | +18.83 [+15.22, +22.67] (n 39) |
+| rule_r@N3R1 − returnrule@N3R1 | -23.92 [-28.99, -18.81] (n 39) | +15.18 [+12.39, +17.84] (n 39) |
+| rule_r@N3R1 − mow_under@N3R1 | -66.32 [-81.72, -52.1] (n 39) | +45.65 [+36.91, +55.51] (n 39) |
+| rule_r@N3R1 − rule@N4R0 | -4.742 [-10.48, +0.569] (n 39) | +2.121 [+0.2115, +4.234] (n 39) |
+| rule_r@N3R1 − rendezvous@N4R0 | -7.254 [-13.51, -1.813] (n 36) | +5.055 [+1.892, +8.848] (n 36) |
+| rule_r@N3R1 − returnrule@N4R0 | -4.17 [-8.64, +0.3176] (n 39) | +2.936 [+1.438, +4.43] (n 39) |
+## Real missions (cross-check): found rate and real t_actionable
+| connected@N3R1 | n 35 | found 0.143 |
+| mow_above@N3R1 | n 36 | found 0.028 |
+| mow_under@N3R1 | n 36 | found 0.056 |
+| rendezvous@N3R1 | n 34 | found 0.088 |
+| returnrule@N3R1 | n 35 | found 0.114 |
+| rule@N3R1 | n 34 | found 0.088 |
+| rule_r@N3R1 | n 32 | found 0.094 |
+| connected@N4R0 | n 32 | found 0.094 |
+| mow_above@N4R0 | n 36 | found 0.056 |
+| mow_under@N4R0 | n 36 | found 0.083 |
+| rendezvous@N4R0 | n 30 | found 0.100 |
+| returnrule@N4R0 | n 32 | found 0.094 |
+| rule@N4R0 | n 32 | found 0.125 |
+| found: rule_r − rule@N3R1 | +0 [-0.09375, +0.09375] (n 32) |
+| found: rule_r − mow_under@N3R1 | +0.03125 [-0.0625, +0.125] (n 32) |
+| found: rule_r − mow_above@N3R1 | +0.0625 [+0, +0.1562] (n 32) |
+| found: rule_r − connected@N3R1 | -0.0625 [-0.1875, +0.0625] (n 32) |
+| found: rule_r − rendezvous@N3R1 | +0 [+0, +0] (n 32) |
+| found: rule_r − returnrule@N3R1 | -0.03125 [-0.09375, +0] (n 32) |
+| found: rule_r − rule@N4R0 | -0.03125 [-0.09375, +0] (n 32) |
+| found: rule_r − mow_under@N4R0 | +0 [-0.09375, +0.09375] (n 32) |
+| found: rule_r − returnrule@N4R0 | +0 [-0.09375, +0.09375] (n 32) |
+| found: rule_r − rendezvous@N4R0 | +0 [-0.1, +0.1] (n 30) |

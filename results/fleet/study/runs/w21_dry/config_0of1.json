@@ -1,0 +1,1491 @@
+{
+ "argv": [
+  "/home/lunarz/optsearch/results/scripts/eval_final.py",
+  "--tag",
+  "w21_dry",
+  "--regimes",
+  "H3_16A_real,H3_16A_none,H3_16C_real,H3_16C_none,H3_8A_real,H3_8A_none,H3_8C_real,H3_8C_none,H3_4A_none,H3_4C_none,H3_2A_real,H3_2A_none,H3_2C_real,H3_2C_none,H1_4A_b15,H1_4A_b30,H1_4B_b15,H1_4B_b30,H1_4C_b15,H1_4C_b30,H1_4C2_b15,H1_4C2_b30,H1_4A_6h,H1_4C_6h,H1_eq_12A,H1_eq_1C,H2_8A_real,H2_8A_perfect,H2_6A_2Ar_real,H2_6A_2Ar_perfect,H2_8C_real,H2_8C_perfect,H2_6C_2Cr_real,H2_6C_2Cr_perfect,H5_6A,H5_2D_4A,H5_1E_4A,H5_2C2_4A,H5_3A_1F,H5_4A_2C,H4_4C_t320,H4_4C_t640,H4_4C_t1280,H4_4A_t320,H4_4A_t640,H4_8A_t320",
+  "--regimes-json",
+  "/home/lunarz/optsearch/results/fleet/study/regimes_dry.json",
+  "--seed0",
+  "760000",
+  "--seeds",
+  "2",
+  "--procs",
+  "8",
+  "--shard",
+  "0/1",
+  "--out",
+  "/home/lunarz/optsearch/results/fleet/study/runs",
+  "--ref",
+  "rule",
+  "--knobs",
+  "default"
+ ],
+ "regimes": {
+  "H3_16A_real": {
+   "team": "16A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_16A_real"
+  },
+  "H3_16A_none": {
+   "team": "16A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_16A_none"
+  },
+  "H3_16C_real": {
+   "team": "16C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_16C_real"
+  },
+  "H3_16C_none": {
+   "team": "16C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_16C_none"
+  },
+  "H3_8A_real": {
+   "team": "8A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_8A_real"
+  },
+  "H3_8A_none": {
+   "team": "8A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_8A_none"
+  },
+  "H3_8C_real": {
+   "team": "8C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_8C_real"
+  },
+  "H3_8C_none": {
+   "team": "8C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_8C_none"
+  },
+  "H3_4A_none": {
+   "team": "4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_4A_none"
+  },
+  "H3_4C_none": {
+   "team": "4C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_4C_none"
+  },
+  "H3_2A_real": {
+   "team": "2A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_2A_real"
+  },
+  "H3_2A_none": {
+   "team": "2A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_2A_none"
+  },
+  "H3_2C_real": {
+   "team": "2C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_2C_real"
+  },
+  "H3_2C_none": {
+   "team": "2C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "none",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H3_2C_none"
+  },
+  "H1_4A_b15": {
+   "team": "4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_under",
+    "mow_above"
+   ],
+   "name": "H1_4A_b15"
+  },
+  "H1_4A_b30": {
+   "team": "4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 3000.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_under",
+    "mow_above"
+   ],
+   "name": "H1_4A_b30"
+  },
+  "H1_4B_b15": {
+   "team": "4B",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_under",
+    "mow_above"
+   ],
+   "name": "H1_4B_b15"
+  },
+  "H1_4B_b30": {
+   "team": "4B",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 3000.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_under",
+    "mow_above"
+   ],
+   "name": "H1_4B_b30"
+  },
+  "H1_4C_b15": {
+   "team": "4C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_under",
+    "mow_above"
+   ],
+   "name": "H1_4C_b15"
+  },
+  "H1_4C_b30": {
+   "team": "4C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 3000.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_under",
+    "mow_above"
+   ],
+   "name": "H1_4C_b30"
+  },
+  "H1_4C2_b15": {
+   "team": "4C2",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_above"
+   ],
+   "name": "H1_4C2_b15"
+  },
+  "H1_4C2_b30": {
+   "team": "4C2",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 3000.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_above"
+   ],
+   "name": "H1_4C2_b30"
+  },
+  "H1_4A_6h": {
+   "team": "4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H1_4A_6h"
+  },
+  "H1_4C_6h": {
+   "team": "4C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H1_4C_6h"
+  },
+  "H1_eq_12A": {
+   "team": "12A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H1_eq_12A"
+  },
+  "H1_eq_1C": {
+   "team": "1C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H1_eq_1C"
+  },
+  "H2_8A_real": {
+   "team": "8A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_8A_real"
+  },
+  "H2_8A_perfect": {
+   "team": "8A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "perfect",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_8A_perfect"
+  },
+  "H2_6A_2Ar_real": {
+   "team": "6A+2Ar",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_6A_2Ar_real"
+  },
+  "H2_6A_2Ar_perfect": {
+   "team": "6A+2Ar",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "perfect",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_6A_2Ar_perfect"
+  },
+  "H2_8C_real": {
+   "team": "8C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_8C_real"
+  },
+  "H2_8C_perfect": {
+   "team": "8C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "perfect",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_8C_perfect"
+  },
+  "H2_6C_2Cr_real": {
+   "team": "6C+2Cr",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_6C_2Cr_real"
+  },
+  "H2_6C_2Cr_perfect": {
+   "team": "6C+2Cr",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "perfect",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H2_6C_2Cr_perfect"
+  },
+  "H5_6A": {
+   "team": "6A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_above"
+   ],
+   "name": "H5_6A"
+  },
+  "H5_2D_4A": {
+   "team": "2D+4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H5_2D_4A"
+  },
+  "H5_1E_4A": {
+   "team": "1E+4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H5_1E_4A"
+  },
+  "H5_2C2_4A": {
+   "team": "2C2+4A",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq",
+    "mow_above"
+   ],
+   "name": "H5_2C2_4A"
+  },
+  "H5_3A_1F": {
+   "team": "3A+1F",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H5_3A_1F"
+  },
+  "H5_4A_2C": {
+   "team": "4A+2C",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H5_4A_2C"
+  },
+  "H4_4C_t320": {
+   "team": "4C:thermal_320",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H4_4C_t320"
+  },
+  "H4_4C_t640": {
+   "team": "4C:thermal_640",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H4_4C_t640"
+  },
+  "H4_4C_t1280": {
+   "team": "4C:thermal_1280",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H4_4C_t1280"
+  },
+  "H4_4A_t320": {
+   "team": "4A:thermal_320",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H4_4A_t320"
+  },
+  "H4_4A_t640": {
+   "team": "4A:thermal_640",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H4_4A_t640"
+  },
+  "H4_8A_t320": {
+   "team": "8A:thermal_320",
+   "tmax": 1200,
+   "base": "alt",
+   "base_dx": 1500.0,
+   "radio": "halow",
+   "sites": [
+    "E1a_smokies",
+    "E1b_shenandoah",
+    "E2a_ncascades",
+    "E2b_olympic",
+    "E5a_newriver",
+    "E5b_columbia"
+   ],
+   "packs": null,
+   "slots": null,
+   "charge_w": null,
+   "comm": "real",
+   "c_fd_s": null,
+   "modes": [
+    "blank",
+    "real"
+   ],
+   "pols": [
+    "rule",
+    "ro_xcraq"
+   ],
+   "name": "H4_8A_t320"
+  }
+ },
+ "pols": [
+  "rule",
+  "rollout",
+  "mow_under",
+  "mow_above",
+  "connected",
+  "rendezvous",
+  "returnrule"
+ ],
+ "seeds": [
+  760000,
+  760001
+ ],
+ "knobs": {
+  "rule": [
+   {
+    "v_under": 2.0,
+    "v_above": 8.0,
+    "spacing_under": 30.0,
+    "spacing_above": 40.0,
+    "w_under": 1.0,
+    "switch_s": 30.0,
+    "claim_disc": 0.1,
+    "t_exp": 1.0,
+    "rtb_margin": 1.3,
+    "p_confirm_lead": 0.5,
+    "lead_r": 1500.0,
+    "confirm_v": 1.0,
+    "relay_r": 600.0,
+    "thr": 0.25,
+    "c_haz": 0.0,
+    "lam": 0.0
+   },
+   "default"
+  ],
+  "rollout": [
+   {
+    "v_under": 2.0,
+    "v_above": 8.0,
+    "spacing_under": 30.0,
+    "spacing_above": 40.0,
+    "w_under": 1.0,
+    "switch_s": 30.0,
+    "claim_disc": 0.1,
+    "t_exp": 1.0,
+    "rtb_margin": 1.3,
+    "p_confirm_lead": 0.5,
+    "lead_r": 1500.0,
+    "confirm_v": 1.0,
+    "relay_r": 600.0,
+    "thr": 0.25,
+    "c_haz": 0.0,
+    "lam": 0.0
+   },
+   "default"
+  ],
+  "mow_under": [
+   {
+    "half": 1000.0,
+    "spacing": 40.0,
+    "rtb_margin": 1.3,
+    "thr": 0.25,
+    "speed": 2.5
+   },
+   "default"
+  ],
+  "mow_above": [
+   {
+    "half": 1500.0,
+    "spacing": 50.0,
+    "rtb_margin": 1.3,
+    "thr": 0.25,
+    "speed": 8.0
+   },
+   "default"
+  ],
+  "connected": [
+   {
+    "v_under": 2.0,
+    "v_above": 8.0,
+    "spacing_under": 30.0,
+    "spacing_above": 40.0,
+    "w_under": 1.0,
+    "switch_s": 30.0,
+    "claim_disc": 0.1,
+    "t_exp": 1.0,
+    "rtb_margin": 1.3,
+    "p_confirm_lead": 0.5,
+    "lead_r": 1500.0,
+    "confirm_v": 1.0,
+    "relay_r": 600.0,
+    "thr": 0.25,
+    "c_haz": 0.0,
+    "lam": 0.0,
+    "eps": 0.1,
+    "replace_s": 300.0,
+    "w_claim": 2.0
+   },
+   "default"
+  ],
+  "rendezvous": [
+   {
+    "v_under": 2.0,
+    "v_above": 8.0,
+    "spacing_under": 30.0,
+    "spacing_above": 40.0,
+    "w_under": 1.0,
+    "switch_s": 30.0,
+    "claim_disc": 0.1,
+    "t_exp": 1.0,
+    "rtb_margin": 1.3,
+    "p_confirm_lead": 0.5,
+    "lead_r": 1500.0,
+    "confirm_v": 1.0,
+    "relay_r": 600.0,
+    "thr": 0.25,
+    "c_haz": 0.0,
+    "lam": 0.0,
+    "T": 600.0,
+    "window": 60.0,
+    "p_r": 1.0
+   },
+   "default"
+  ],
+  "returnrule": [
+   {
+    "v_under": 2.0,
+    "v_above": 8.0,
+    "spacing_under": 30.0,
+    "spacing_above": 40.0,
+    "w_under": 1.0,
+    "switch_s": 30.0,
+    "claim_disc": 0.1,
+    "t_exp": 1.0,
+    "rtb_margin": 1.3,
+    "p_confirm_lead": 0.5,
+    "lead_r": 1500.0,
+    "confirm_v": 1.0,
+    "relay_r": 600.0,
+    "thr": 0.25,
+    "c_haz": 0.0,
+    "lam": 0.0,
+    "alpha": 2.0,
+    "w_det": 1.0
+   },
+   "default"
+  ]
+ }
+}

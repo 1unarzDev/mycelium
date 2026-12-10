@@ -1,0 +1,331 @@
+{
+ "ref": "rule",
+ "pos_dt": 300,
+ "summary": {
+  "core3M": {
+   "ro_roles%returnrule": {
+    "found": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "found_uncond": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "T_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "cost_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "t_actionable_min_given_found": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lost_real": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "false_dispatch": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dets_false_real": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_T": {
+     "mean": 0.10960583333333333,
+     "se": 0.013676153204559621,
+     "n": 48
+    },
+    "etd_rb_min": {
+     "mean": 164.30166666666665,
+     "se": 2.1301611308907873,
+     "n": 48
+    },
+    "obj_rb_min": {
+     "mean": 1474.156076388889,
+     "se": 22.282618068802464,
+     "n": 48
+    },
+    "lost_blank": {
+     "mean": 0.6458333333333334,
+     "se": 0.13477582955292275,
+     "n": 48
+    },
+    "util_T": {
+     "mean": 0.11783333333333333,
+     "se": 0.009896148837822265,
+     "n": 48
+    },
+    "util_E": {
+     "mean": 0.1247375,
+     "se": 0.009845385221041848,
+     "n": 48
+    },
+    "pack_wait_h_blank": {
+     "mean": 4.633981481481482,
+     "se": 0.2572872274684242,
+     "n": 48
+    },
+    "pos_over_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "bound_T": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "etd_lb_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_exceeds_bound": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "dup_share": {
+     "mean": 0.5449766666666667,
+     "se": 0.021269187408273837,
+     "n": 48
+    },
+    "dup_self": {
+     "mean": 0.23158708333333333,
+     "se": 0.01407013018042756,
+     "n": 48
+    },
+    "dup_other": {
+     "mean": 0.31339,
+     "se": 0.01643129592893559,
+     "n": 48
+    },
+    "missed_mass": {
+     "mean": 0.8374695833333333,
+     "se": 0.015837907747073693,
+     "n": 48
+    },
+    "missed_share": {
+     "mean": 0.8450383333333332,
+     "se": 0.01611547480044368,
+     "n": 48
+    },
+    "reach_mass": {
+     "mean": 0.9912710416666667,
+     "se": 0.000575903409914992,
+     "n": 48
+    },
+    "fleet_usd": {
+     "mean": 30000.0,
+     "se": 0.0,
+     "n": 48
+    },
+    "lat_deliver_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_hold_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_route_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_review_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "lat_actionable_min": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "link_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "hold_share": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "pos_share_A": {
+     "mean": 1.0,
+     "se": 0.0,
+     "n": 48
+    },
+    "obj_act_rb_min": {
+     "mean": 1475.3391666666666,
+     "se": 22.214726611927315,
+     "n": 48
+    },
+    "pos_act_T": {
+     "mean": 0.10925270833333334,
+     "se": 0.013691079506170772,
+     "n": 48
+    },
+    "rev_n": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_repeat": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_repeat_rej": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "rev_n_blank": {
+     "mean": 425.1875,
+     "se": 2.46763738506783,
+     "n": 48
+    },
+    "rev_repeat_blank": {
+     "mean": 127.25,
+     "se": 6.346070152699127,
+     "n": 48
+    },
+    "rev_repeat_rej_blank": {
+     "mean": 124.14583333333333,
+     "se": 6.281374413632074,
+     "n": 48
+    },
+    "cost_min_cl0": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_rb_min_cl0": {
+     "mean": 1467.6977430555555,
+     "se": 21.952604263956513,
+     "n": 48
+    },
+    "obj_act_rb_min_cl0": {
+     "mean": 1468.8808333333334,
+     "se": 21.882716548121117,
+     "n": 48
+    },
+    "cost_min_cl600": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_rb_min_cl600": {
+     "mean": 1474.156076388889,
+     "se": 22.282618068802464,
+     "n": 48
+    },
+    "obj_act_rb_min_cl600": {
+     "mean": 1475.3391666666666,
+     "se": 22.214726611927315,
+     "n": 48
+    },
+    "cost_min_cl1800": {
+     "mean": null,
+     "se": null,
+     "n": 0
+    },
+    "obj_rb_min_cl1800": {
+     "mean": 1487.0727430555555,
+     "se": 23.16484946205371,
+     "n": 48
+    },
+    "obj_act_rb_min_cl1800": {
+     "mean": 1488.2558333333334,
+     "se": 23.101393525417336,
+     "n": 48
+    },
+    "strata": {
+     "subj_0-250m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_250-500m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_500-1000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_1000-2000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_2000-5000m": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "subj_5000-infm": {
+      "found": null,
+      "se": null,
+      "n": 0
+     },
+     "base_ipp": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       0.10168541666666668,
+       0.013022789834168233,
+       24
+      ],
+      "etd_rb_min": [
+       165.47152777777777,
+       2.0740684154179694,
+       24
+      ]
+     },
+     "base_remote": {
+      "found": [
+       null,
+       null,
+       0
+      ],
+      "pos_T": [
+       0.11752625,
+       0.024276833994008467,
+       24
+      ],
+      "etd_rb_min": [
+       163.13180555555553,
+       3.7582113023622243,
+       24
+      ]
+     }
+    }
+   }
+  }
+ }
+}
