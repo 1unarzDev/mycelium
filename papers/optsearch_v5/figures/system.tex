@@ -1,0 +1,36 @@
+% System diagram (TikZ), full text width. Included from main.tex inside figure*.
+\begin{tikzpicture}[
+  font=\footnotesize, >=latex, node distance=1.6mm,
+  box/.style={draw, rounded corners=2pt, align=left, inner sep=2.5pt, text width=45.5mm, minimum height=6.5mm},
+  world/.style={box, fill=green!7},
+  sim/.style={box, fill=gray!10},
+  plan/.style={box, fill=blue!7},
+  meth/.style={box, fill=blue!18, very thick},
+  head/.style={font=\small\bfseries, align=center, text width=45.5mm, inner sep=2.5pt},
+  lab/.style={font=\scriptsize, align=center, fill=white, inner sep=1pt}]
+% world column
+\node[head] (hw) {World (public data only)};
+\node[world, below=2mm of hw] (site) {Real site: 10\,m DEM, 1\,m canopy height, land cover, trails, IPP};
+\node[world, below=of site] (stems) {Stems from Reineke + 1,035 FIA plots; crowns; understorey};
+\node[world, below=of stems] (flight) {Flight: braking-rule safe speed, $v^{2.32}$ hazard, 0.6\,\% drift, Zeng power; classes A--F};
+\node[world, below=of flight] (cond) {ERA5 weather window per mission; thermal contrast; packs and chargers};
+\node[world, below=of cond] (subj) {Person: ISRID rings (checked on 193 finds), behaviour mix, $p_{\mathrm{out}}$};
+% truth column
+\node[head, right=13mm of hw.east, anchor=west, text width=45.5mm] (hs) {Truth simulator (1\,s step)};
+\node[sim, below=2mm of hs] (rays) {Rays through trunks (under) and crown gaps (above); drift; hazard; energy};
+\node[sim, below=of rays] (det) {Detector looks fitted on public imagery; pass correlation; persistent clutter};
+\node[sim, below=of det] (radio) {Links: FSPL + Deygout + P.833 + near-ground + shadowing + bursts; one channel};
+\node[sim, below=of radio] (rev) {Base: one reviewer, 25\,s/chip, recall 0.69; clock stops at a confirmed find};
+\node[sim, below=of rev] (log) {Pack swaps, charger queue, weather recall; failed drones fall silent};
+% planner column
+\node[head, right=13mm of hs.east, anchor=west, text width=45.5mm] (hp) {Planner (packets only)};
+\node[plan, below=2mm of hp] (bel) {Belief per cluster: 25\,m posterior, pass-level misses, teammate status};
+\node[plan, below=of bel] (base) {Tuned base policy picks blocks, band and speed (equal-budget CMA-ES)};
+\node[meth, below=of base] (roll) {\textbf{Rollout over roles}: relay $\leftrightarrow$ searcher every 5\,min by closed-form $J$};
+\node[plan, below=of roll] (resp) {Glimpse responder: continue / transmit / confirm an undelivered chip};
+\node[plan, below=of resp] (pipe) {Review score v2 + value rule for leads; learned role scorer (distilled)};
+% arrows between columns
+\draw[->, line width=1.2pt, gray!70] ([xshift=1mm]flight.east) -- ([xshift=-1mm]flight.east -| det.west);
+\draw[->, thick] ([xshift=1mm]rays.east) -- node[lab, above=1pt]{packets} ([xshift=-1mm]rays.east -| bel.west);
+\draw[<-, thick] ([xshift=1mm]radio.east) -- node[lab, above=1pt]{actions} ([xshift=-1mm]radio.east -| roll.west);
+\end{tikzpicture}

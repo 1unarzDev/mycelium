@@ -1,0 +1,859 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifXeTeX % tectonic build: Times text via TeX Gyre Termes, Times-compatible math
+  \usepackage{newtxmath}
+  \usepackage{fontspec}
+  \setmainfont{TeX Gyre Termes}
+\else % pdflatex (arXiv)
+  \usepackage[T1]{fontenc}
+  \usepackage{newtxtext,newtxmath}
+\fi
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+\usepackage[hidelinks]{hyperref}
+\input{macros}
+\IfFileExists{results_values.tex}{\input{results_values}}{}
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\title{Searching Under the Canopy: Rollout over Roles for\\GPS-Denied Multi-Drone Search and Rescue}
+
+\author{\IEEEauthorblockN{Liam Bray}
+\IEEEauthorblockA{\textcolor{resred}{[AFFILIATION AND EMAIL PLACEHOLDER: not found in the repository; author to supply]}}}
+
+\maketitle
+
+\begin{abstract}
+To find a person lost in a dense forest a drone generally has to fly beneath the crowns, where satellite navigation
+fails, flight is slow and risky, and the radio link to the team passes through foliage. We study a team in which
+GPS-denied searchers fly 3--8\,m above the ground among the trunks while relays hover above the canopy, and in which
+connection management (who relays, when a searcher stays silent, climbs or returns to report) is a planning decision.
+The objective is the time until the person is reliably located \emph{and} that information has reached responders,
+with unfound probability, lost drones and false dispatches priced in the same units. We build the problem from public
+data and published measurements only: real terrain and 1\,m canopy height, inventory-based stem fields, replayed
+reanalysis weather, a person detector fitted on public aerial imagery, persistent ground clutter, a human reviewer
+with published speed and recall, radio propagation checked against forest link measurements, battery logistics and a
+lost-person prior checked against real finds. The planner is a tuned index policy improved by multi-agent rollout
+over team roles, with a responder for weak, undelivered glimpses and a detection pipeline chosen by evidence. A
+learned scorer distilled from the rollout makes the role decision without simulation. Every policy family receives
+the same tuning budget. On \TBD[K]{eval.n_sites} held-out forests and \TBD[N]{eval.n_seeds} paired seeds, rollout over
+roles changes the delivery-aware objective by \TBD{fin.N3R1.d.method.base.objact} minutes against its tuned base policy
+and by \TBD{fin.N3R1.d.method.best.objact} against the best tuned baseline. With 15-minute packs every drone
+returns to the base often enough to act as a data mule, so a relay is worth little: at 3+1 the role rollout mostly
+turns the relay into a fourth searcher early in the mission, and a static four-searcher team is the control for that
+gain (\TBD{fin.N3R1.d.method.rule4.objact} minutes). Block-level lookahead, the textbook form of multi-agent rollout,
+made missions worse, because the planning model's cost estimates are biased at that scale; extra confirmation never
+raised the find rate, and re-checking rejected leads did not measurably raise it, once the review score was
+calibrated. A fleet study over endurance, fleet size and mixed airframes and an adversarial stress suite
+complete the evaluation.
+\end{abstract}
+
+\begin{IEEEkeywords}
+search and rescue, multi-robot planning, rollout, communication-aware planning, under-canopy flight, UAV
+\end{IEEEkeywords}
+
+%=====================================================================================================================
+\section{Introduction}
+Small drones are now routine in wilderness search, but most of that search still happens from above the trees. In a
+closed forest the view from above is poor: a single thermal frame through dense foliage finds about half of the people
+that an integrated, occlusion-removing view finds~\cite{schedl2021}, and visible-light detectors are nearly blind to a
+person seen through the crowns (Section~\ref{sec:det}). To see a person in such a forest a drone generally has to fly
+under the canopy, and doing so changes every other part of the problem. Under the crowns satellite navigation degrades
+to metres of error and fixes are lost, so the searcher navigates by lidar or visual-inertial odometry and its position
+drifts with distance flown~\cite{liu2022}. It flies at a few metres per second among trunks, its hazard grows steeply
+with speed~\cite{loquercio2021,karhunen2026}, and one battery buys about a kilometre and a half of path. Its radio link
+passes through foliage: at sub-GHz frequencies the ITU woodland model saturates near 26\,dB of excess
+loss~\cite{itu_p833}, and links near the forest floor measure about 12\,dB worse than that~\cite{bianco2023}. A
+searcher that sees the person may be unable to tell anyone.
+
+This paper takes the architecture this physics suggests: GPS-denied searchers under the canopy and relays above it,
+so that the searchers can coordinate and reach the base station where human reviewers check image chips and
+responders are told. In this architecture communication is not a constraint to satisfy at all times but a decision.
+A searcher can stay out of contact while it covers a promising area, climb through a gap to report, fly to a predicted
+link point, or carry its evidence home; a relay can hover where the posterior mass is, or become a searcher. The
+motivating case is a weak glimpse: one of two searchers on different routes catches a faint view of a person through
+foliage and has no link. It can slow down for a better view, continue, move to where it can transmit, or keep the
+evidence. The right answer depends on the posterior, the link map, the review queue and the other searcher's plan.
+
+We pose the problem around the quantity responders care about: the time until the person is reliably located
+\emph{and} that information has reached them. A team that never flies must not look good, so probability left unfound
+at the end of the mission is charged, and so are lost drones and false dispatches. The planner may therefore take
+risks (fly fast under dense canopy, stay silent, turn a relay into a searcher) when they pay. Detection is part of the
+decision: recall depends on canopy, altitude, speed and thermal contrast, false alarms load a human reviewer, and the
+planner chooses where, how high and how fast to look and whether to confirm a lead.
+
+The paper makes four contributions.
+\begin{enumerate}
+\item \emph{A public-data world for under-canopy search} (Section~\ref{sec:world}). Every parameter that can change a
+result has a public source or is swept, and the world is checked against published measurements: terrain and canopy,
+inventory stem fields, measured under-canopy flight, reanalysis weather, a detector fitted across public datasets,
+persistent ground clutter, human review, forest radio links and lost-person finds. A calibration harness checks that
+the planner's detection model matches what the simulator does.
+\item \emph{A planner in which connection management is a decision} (Section~\ref{sec:planner}). A tuned index policy
+is improved by one-agent-at-a-time rollout over team roles, scored by a closed-form expected cost that includes
+delivery delay, review and priced risk; a responder decides what to do with an undelivered glimpse; and the
+ground-station detection pipeline (review score, lead confirmation) is fixed by measured evidence for every policy. A
+small network distilled from the rollout makes the role decision with no simulation (Section~\ref{sec:learning}).
+\item \emph{An evaluation that can resolve the differences it claims} (Section~\ref{sec:eval}). Equal-budget tuning of
+every policy family, held-out forests in two sets, paired seeds, blank-mission objectives that remove the variance of
+the subject's position, realized costs on real subjects, and a coverage bound.
+\item \emph{Findings, including negative ones} (Sections~\ref{sec:results}--\ref{sec:stress}). Held-out results for
+the method, a static team-composition control and every baseline; why block-level rollout does not help (the
+planning model's block-level cost estimates are biased, for three identified reasons); why more confirmation and re-checking do not raise finds; where links bind as
+endurance and fleet size grow; and an adversarial stress suite whose findings were all fixed before the finals.
+\end{enumerate}
+
+%=====================================================================================================================
+\section{Related Work}\label{sec:related}
+\textbf{Search theory and SAR practice.} Koopman's sweep width~\cite{koopman1980} and Stone's optimal allocation of
+effort~\cite{stone1975,washburn2002} underlie search planning; the discrete index rule (search where posterior mass
+times detection probability per unit cost is largest) is the template of our base policy, and false positives and
+verification are treated in~\cite{kress2008,chung2012}. Operational planning follows the IAMSAR
+manual~\cite{iamsar}; the U.S. Coast Guard's SAROPS applies Bayesian search theory~\cite{kratzke2010}, as did the
+search for AF447~\cite{stone2014}. Land sweep widths come from detection experiments~\cite{koester2004}. Lost-person
+behaviour is summarised in ISRID distance rings by category and terrain~\cite{koester2008,twardy2006}, evaluated
+against real finds by MapScore~\cite{sava2016}, and modelled as agent strategies by Hashimoto et
+al.~\cite{hashimoto2022}; Yosemite incident data~\cite{doke2012,doherty2014} give real distances from the initial
+planning point to the find. None of this work has a stochastic channel between the searcher and the people who act on
+a find.
+
+\textbf{Multi-UAV search and communication-aware planning.} Goodrich et al.\ established camera drones for wilderness
+SAR~\cite{goodrich2008}. Hayat et al.\ and Yanmaz plan multi-UAV search with relays that form a chain to the base after
+a detection and compare joint and decoupled optimisation of search and connectivity~\cite{hayat2017,yanmaz2023}.
+Connectivity-maintaining teams use relay chains~\cite{varadharajan2020} or a hard connectivity constraint with
+guarantees on belief convergence~\cite{ziavras2026}; periodic and recurrent connectivity require rendezvous at set
+times or after events~\cite{hollinger2012,banfi2018}; PRoID returns to report when the predicted rate of information
+delivery favours it~\cite{kim2026proid}. Dec-MCTS~\cite{best2019}, ACHORD~\cite{saboia2022} and learned implicit
+rendezvous~\cite{tan2024ir2} plan under intermittent connectivity~\cite{amigoni2017}, and Schack et al.\ read the
+absence of messages as evidence about a teammate~\cite{schack2024}. SAREnv provides wilderness priors and metrics with
+perfect detection and no communication model~\cite{grontved2025}. Tian et al.\ fly several UAVs under the forest
+canopy for SAR with intermittent links to a ground station~\cite{tian2020}. To our knowledge no prior planner treats
+under-canopy search with an above-canopy relay layer, role allocation between them, and delivered, human-confirmed
+detection as the objective.
+
+\textbf{Rollout and learned policies.} Rollout improves any base policy by one-step lookahead with the base policy's
+cost-to-go~\cite{bertsekas2020book}. Multiagent rollout optimises one agent at a time, so its cost grows linearly in the
+number of agents while cost improvement is kept~\cite{bertsekas2021}; Bhattacharya et al.\ extend it to POMDPs and
+imperfect communication~\cite{bhattacharya2024}, and Garces et al.\ distil rollout into neural base policies by
+approximate policy iteration~\cite{garces2023}, in the spirit of expert iteration~\cite{anthony2017}. POMCP~\cite{silver2010}
+and macro-action Dec-POMDPs~\cite{amato2019} are the general alternatives. Our negative result on block-level rollout
+(Section~\ref{sec:neg}) concerns a condition that the improvement property does not cover: the guarantee holds for the
+planning model, and it transfers to the world only as far as the model is unbiased for the decisions it ranks.
+
+\textbf{Under-canopy flight and detection under occlusion.} Autonomous under-canopy flight has been shown with semantic
+lidar SLAM~\cite{liu2022}, learned high-speed policies~\cite{loquercio2021}, micro-drone swarms~\cite{zhou2022} and
+lightweight lidar quadrotors in boreal forest~\cite{karjalainen2025,karhunen2026}, with public flight
+logs~\cite{kiani2026forvis}. Krishnan et al.\ relate safe speed to sensing-to-action latency~\cite{krishnan2020}.
+Airborne optical sectioning (AOS) integrates many thermal frames to remove occlusion, and an adaptive variant
+double-checks uncertain detections~\cite{schedl2020,schedl2021}. Public SAR imagery includes WiSARD~\cite{broyles2022},
+HERIDAL~\cite{bozicstulic2019}, NOMAD~\cite{russellbernal2024} and HIT-UAV~\cite{suo2023hituav}; human review of SAR
+imagery has measured speed and recall~\cite{gotovac2020,pyrro2021}.
+
+%=====================================================================================================================
+\section{Problem}\label{sec:problem}
+
+\begin{figure*}[t]
+\centering
+\input{figures/system.tex}
+\caption{The system. A real site feeds a truth simulator that traces rays through trunks and crowns and samples
+detector looks, clutter, links, hazards and the review queue each second. The planner sees only packets that reach it.
+The tuned base policy picks search blocks; rollout over roles decides every five minutes which drones relay and which
+search; the glimpse responder handles undelivered detections; the base reviews chips in the order of a calibrated
+score. A learned role scorer, distilled from the rollout's decisions, can replace the role rollout.}
+\label{fig:system}
+\end{figure*}
+
+\subsection{Mission and team}
+A mission starts when a team arrives at the initial planning point (IPP) of a real site. The core team is three
+searchers and one relay of the same 2\,kg quadrotor class, specified from component datasheets (an Orin Nano computer,
+a stereo camera, a lidar, an autopilot, a 640\,px thermal camera and a sub-GHz radio). Searchers fly under the canopy
+at 3--8\,m above ground and transit above it; relays hover 15\,m above the local canopy, within the 120\,m altitude
+cap~\cite{faa107}. The base station sits at the IPP or 1.5\,km from it. It is where one human operator reviews image
+chips and where responders are told. Roles are not fixed: any searcher-capable drone can be re-roled.
+
+\subsection{Objective}\label{sec:objective}
+Let $T$ be the time at which a true detection, confirmed by the human reviewer, reaches the base. With mission
+horizon $H=3$\,h, drones lost $L$ and false dispatches $F$ (human-confirmed false leads), the realized cost of a
+mission is
+\begin{equation}\label{eq:cost}
+C = \min(T,H) + \Vmiss\,\mathbf{1}[T>H] + c_L L + c_F F,
+\end{equation}
+with $\Vmiss = 24$\,h, $c_L=600$\,s per drone and $c_F=60$\,s per false dispatch. The miss charge is what makes the
+problem well posed: without it, a team that never takes off beats every policy, because flying costs drones and false
+dispatches while finds are rare. Its value reflects that the wider operation finds a missed subject on a scale of a
+day, as survival hazard rises after about 17\,h~\cite{adams2007}; it is swept from 6 to 72\,h. At these prices one
+drone is worth about 0.7\,\% probability of success. Finals are re-scored at $c_L\in\{0, 600, 1800\}$\,s.
+
+Real finds are rare (a few percent of missions in 3\,h), so the realized cost~\eqref{eq:cost} ranks policies slowly.
+We therefore also score each policy on \emph{blank} missions, which are the same missions with an undetectable
+subject. The search plan's probability of success $\POS(t)$ is computed from the flown passes against the true prior
+under the calibrated pass model (Section~\ref{sec:calib}), and the expected detection time is
+$\mathrm{ETD} = \int_0^H (1-\POS(t))\,dt$. The model-based objective is
+\begin{equation}\label{eq:objrb}
+\mathrm{obj} = \mathrm{ETD} + \Vmiss\,(1-\POS(H)) + c_L L + c_F F,
+\end{equation}
+which is a Rao--Blackwellised version of~\eqref{eq:cost} over the subject's position, for a stationary subject. It
+credits a detection at the time of the look and is therefore blind to delivery: a relay is worth nothing to it by
+construction. The \emph{actionable} objective $\mathrm{obj}_{\mathrm{act}}$ charges each increment of $\POS$ the
+delay that a true chip found at that moment would face before it becomes actionable: link or return delay to the base,
+the predicted wait in the review queue given the chips already in it and the scores true chips actually receive, the
+recall of the reviewer and a re-detection delay after a rejection. Its predicted first-review waits match the waits
+observed on real-subject missions (\devnum{25 vs 27, 70 vs 43 and 34 vs 28\,s}). We report all three:
+$\mathrm{obj}_{\mathrm{act}}$ is the primary objective, $\mathrm{obj}$ and $\POS(H)$ isolate search, and the realized
+cost and find rate on real subjects are the truth check.
+
+%=====================================================================================================================
+\section{A Public-Data World}\label{sec:world}
+The world is the part of this work that makes its results believable, so every component that can change a result
+is taken from a public source and checked against a public measurement. Table~\ref{tab:params} lists the parameters
+that matter most; the full list with sources and sweep ranges is in the supplementary parameter table. No value comes
+from the author's own flights.
+
+\begin{table}[t]
+\centering
+\caption{World parameters that can change a planner decision. ASSUMED: no public measurement; swept in every reported
+result (range in brackets).}
+\label{tab:params}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}p{0.31\columnwidth}p{0.36\columnwidth}p{0.29\columnwidth}@{}}
+\toprule
+parameter & value & source \\
+\midrule
+canopy height & Meta CHM, 1\,m & \cite{tolan2024} \\
+stem density & Reineke rule, RD 0.5 / 0.95 & 1,035 FIA plots~\cite{burrill2021fia,reineke1933} \\
+safe speed & braking rule; median 3.8--4.3\,m/s & \cite{krishnan2020,karhunen2026} \\
+hazard per m at 2\,m/s & $2\times10^{-3}$ ref.; $\propto v^{2.32}$ & \cite{karhunen2026,loquercio2021} \\
+share of events lost & 1/12 & \cite{karhunen2026} \\
+odometry drift & 0.6\,\% of path & \cite{liu2022} \\
+power & Zeng model; 260\,J/m under & \cite{zeng2019} \\
+endurance (class A) & 14.5\,min hover, 111\,Wh & datasheets \\
+packs, charger & 4 per drone; 100\,W per port & charger manual \\
+weather & ERA5 window per mission & \cite{hersbach2020,zippenfenig2023} \\
+detector & logistic in px, vis., blur & fitted~\cite{suo2023hituav,schedl2020,broyles2022} \\
+persistent clutter & share 0.8, re-fire 0.7 & AOS tracks; ASSUMED [0.5--0.95] \\
+human review & 25\,s/chip, recall 0.69 & \cite{gotovac2020,pyrro2021} \\
+woodland loss & P.833-10, $A_m$ 26.5\,dB & \cite{itu_p833} \\
+near-ground penalty & 12.2\,dB, $\sigma$ 8.05\,dB & \cite{bianco2023} \\
+burst outages & mean 3.3\,s, $P$ 0.016 & ASSUMED [2--30\,s] \\
+channel access & one shared channel & ASSUMED \\
+subject prior & ISRID rings, lognormal tails & \cite{koester2008,twardy2006} \\
+subject motion & strategy mix, Tobler speed & \cite{hashimoto2022,tobler1993} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sites, canopy and trees}
+Each site is a 10\,km$\times$10\,km tile around a real IPP in a U.S. national park or forest, with 10\,m terrain from
+USGS 3DEP~\cite{usgs3dep}, the 1\,m Meta canopy height model~\cite{tolan2024}, ESA WorldCover~\cite{zanaga2022} and
+OpenStreetMap trails and water. Development uses six forest sites (Great Smoky Mountains, Shenandoah, North Cascades,
+Olympic, New River Gorge, Columbia River Gorge). Twelve further forest sites in the same three forest classes are held
+out in two sets of six (Section~\ref{sec:protocol}). The planner works on a 25\,m grid, about one under-canopy sensing
+swath and ten seconds of flight; the 1\,m canopy is kept for geometry.
+
+Individual tree detection on the smooth canopy model finds only about 40 tops per hectare in closed hardwood forest,
+so stem density follows Reineke's stand-density rule~\cite{reineke1933} with maximum stand density from inventory
+practice~\cite{woodall2005}, a quadratic mean diameter proportional to canopy height, and relative density from 1,035
+Forest Inventory and Analysis plots within 50\,km of the development IPPs~\cite{burrill2021fia} (0.5 in eastern
+hardwoods, 0.95 in Pacific Northwest conifers). Trunks are a reproducible Poisson field per cell. Under the canopy,
+trunks block lines of sight geometrically and understorey attenuates them (Beer--Lambert, swept). From above,
+visibility is the crown gap fraction along the slant ray through the 1\,m canopy, with a crown extinction coefficient
+fitted on the AOS forests~\cite{schedl2020} against a lidar canopy model of the same stands (0.11\,m$^{-1}$, with a
+stand-level spread drawn by the simulator while the planner uses the nominal value). A new independent look needs at
+least 1\,m of camera travel or 5\,s, so repeated looks from one viewpoint are correlated and slowing down for a better
+view is a real choice.
+
+\subsection{Flight, risk and energy}
+Safe speed obeys the rule that the visible free distance must cover the distance travelled during the
+perception-to-action delay plus the braking distance~\cite{krishnan2020}: $v\,t_d + v^2/(2a) \le d_{\mathrm{free}}$,
+with $d_{\mathrm{free}}$ the stem field's free path for the airframe's width capped by the lidar range, autopilot
+braking limits (3\,m/s$^2$, jerk 4\,m/s$^3$, 0.22\,s tracking delay) and a sensing delay that grows with computational
+load. On the development forests the median safe speed is 3.8--4.3\,m/s, falling to 2.3\,m/s at saturated computer
+load, and drones achieve 0.74 of the commanded speed, as measured in boreal forest by Karhunen et
+al.~\cite{karhunen2026}. Real flights agree: 1.4--2.4\,m/s piloted~\cite{kiani2026forvis} and 2\,m/s safe at about
+1000 trees/ha~\cite{karhunen2026}. The loss-or-abort hazard is $2\times10^{-3}$ per metre at 2\,m/s in that reference
+forest (6 events in 3.4\,km; swept $2\times10^{-4}$--$5.4\times10^{-3}$), scaled by stem density and growing as
+$v^{2.32}$, the ratio implied by real-forest success rates at 7 and 10\,m/s~\cite{loquercio2021}. One event in twelve
+destroys the drone~\cite{karhunen2026}; the rest trigger a failsafe (brake, climb out, return on GNSS) that the engine
+enforces over any policy. Each vertical transit through a canopy opening carries a further hazard. Odometry drift is
+0.6\,\% of path (0.36--0.92\,\% measured on a real 1.1\,km forest loop~\cite{liu2022}), correlated over about a
+kilometre, and resets above the canopy on GNSS; a reported detection inherits the reporter's drift. Power follows the
+rotary-wing model of Zeng et al.~\cite{zeng2019} at airspeed, fitted to the propulsion datasheets and checked against
+195 logged flights of a commercial quadrotor~\cite{rodrigues2021}; under the canopy this is about 260\,J per metre and
+the 111\,Wh pack gives 14.5\,min of hover. Searchers therefore transit above the canopy and search under it.
+
+Battery logistics are the main constraint on airtime, and unlimited or instant batteries would hide it. Each drone has
+four packs and the base has one 100\,W charger port per airframe (an AC-limited field charger), so a pack takes about
+78\,min to charge; a drone that lands with no charged pack waits. Sortie timing is a planner decision.
+
+\subsection{Weather, daylight and thermal contrast}
+Each mission replays a real contiguous window of hourly ERA5 reanalysis~\cite{hersbach2020} (2015--2024, via the
+Open-Meteo archive~\cite{zippenfenig2023}) at its site, season and start time, interpolated each minute. Temperature,
+cloud, wind, sun elevation and precipitation drive daylight (night removes the visible camera), the pack derate, the
+flight envelope (relay-altitude wind above 10\,m/s~\cite{gao2021} or rain above 1\,mm/h recalls the team, and no
+policy can override the recall) and the thermal contrast of a clothed person against the background~\cite{fanger1970}.
+Under the canopy the background is shaded air; above it the sunlit crown adds heat scaled by cloud and sun elevation,
+so thermal contrast from above is poor on many leaf-on days. About half of 3\,h missions change contrast class or
+day/night during the mission.
+
+\subsection{Detection, clutter and human review}\label{sec:det}
+The per-look detection probability is a logistic model in the log pixel count on the person, the visible fraction and
+motion blur, fitted per camera on public imagery. The thermal detector is a YOLO11s~\cite{yolo11} network fine-tuned on
+HIT-UAV~\cite{suo2023hituav} (held out by flight day) and tested across datasets on the AOS forest and open-field
+sequences~\cite{schedl2020} and WiSARD thermal flights~\cite{broyles2022}; the visible-light detector uses COCO weights
+with its logistic model fitted on VisDrone occlusion labels~\cite{zhu2022visdrone} and WiSARD. Table~\ref{tab:det}
+gives recall on held-out sets. Through forest canopy thermal frame recall is 0.37, and visible-light detection from
+above the canopy is almost blind (0.07 per frame), so thermal is the only above-canopy sensor and going under is the
+only way to use the visible camera. Thermal contrast enters as a logit offset by contrast class (0, $-2$, $-4$),
+anchored on the AOS low-contrast subjects.
+
+\begin{table}[t]
+\centering
+\caption{Detector recall per frame on held-out public imagery (threshold 0.25). FA: false alarms per frame.}
+\label{tab:det}
+\footnotesize
+\begin{tabular}{@{}l@{\hspace{4pt}}l@{\hspace{4pt}}c@{\hspace{4pt}}c@{}}
+\toprule
+cam. & held-out set & recall [95\% CI] & FA \\
+\midrule
+IR & HIT-UAV held-out days (in domain) & 0.65 [0.53, 0.77] & 0.028 \\
+IR & AOS open field (cross-dataset) & 0.88 [0.79, 0.96] & 0.93 \\
+IR & AOS open, low-contrast subjects & 0.13 [0.07, 0.19] & 0.74 \\
+IR & AOS forest, through canopy & 0.37 [0.25, 0.48] & 0.131 \\
+RGB & WiSARD under canopy (1 flight) & 0.72 & 0.057 \\
+RGB & WiSARD above canopy, nadir & 0.07 & 0.013 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A raw hit becomes a candidate chip only if it is hit again within the next 15 looks. True looks within one pass are
+correlated (the probability of at least one hit in 6 and 16 looks on AOS is 0.72 and 0.88, against 0.94 and 1.00 for
+independent looks), and a per-pass logit random effect with $\sigma=2$ reproduces this; the planner uses the same
+pass model. On the AOS tracks, more than 98\,\% of confirmed false alarms are fixed objects such as stumps, rocks and
+warm ground, which fire again whenever they are back in view. The world therefore contains a persistent clutter field:
+per mission, a Poisson field of objects with a person-likeness rank per camera. A share $s_p=0.8$ of confirmed false
+alarms come from these objects, which re-confirm on a repeat pass with probability 0.7; the rest are transient. The
+total confirmed false-alarm rate per look equals the fitted rate for every camera, contrast and cover, so persistence
+changes \emph{where} false alarms recur, not how many there are. This matters for the planner: without it, re-visiting a
+lead would look like a reliable way to reject false alarms.
+
+Chips that reach the base enter one operator's queue at 25\,s per chip with recall 0.69~\cite{gotovac2020}, ordered by
+the base's probability that the chip is true (Section~\ref{sec:pipeline}); chips older than 2\,h are dropped and a
+human-confirmed false chip is a false dispatch. Recall is drawn independently per chip, since no published study
+measures its correlation within a subject; a variant that ties recall to the detector's view of the chip is swept.
+
+\subsection{Radio}
+Path loss is free-space loss, plus Deygout diffraction over the terrain profile in excess of the smooth-ground
+part~\cite{itu_p526}, plus the saturating woodland excess loss of ITU-R P.833-10~\cite{itu_p833} for each woodland run
+that touches a terminal, its depth measured on the 1\,m canopy. A near-ground penalty of 12.2\,dB per link with a
+terminal in woodland, log-normal shadowing ($\sigma=8.05$\,dB) and Nakagami fading ($m=0.64$) are fitted to measured
+body-to-drone LoRa links through a forest~\cite{bianco2023}. Burst outages are a two-state chain. Radios come from
+datasheets: Wi-Fi HaLow (802.11ah, 915\,MHz)~\cite{mm8108} as the baseline and LoRa~\cite{sx1262} as the alternative,
+with goodput per modulation and MAC overhead, and all nodes share one channel. Packets are stored and forwarded:
+information reaches the base only through the connected component that holds it. On the geometry of the measured links
+(drone at 3, 10 and 30\,m) the model's range is \devnum{652, 652 and 690\,m} against 597, 676 and 589\,m
+measured~\cite{bianco2023}.
+
+\subsection{The lost person}
+The prior follows ISRID distance rings for the subject category and terrain~\cite{koester2008} with lognormal
+tails~\cite{twardy2006}, spread over each IPP annulus by the trail and drainage structure of the site. The mass beyond
+the tile is reported as $\pout$ (0.27 for hikers). Against 193 real IPP-to-find distances from
+Yosemite~\cite{doke2012,doherty2014}, the world's subjects lie within 250\,m, 500\,m and 1\,km of the IPP with
+probability 0.072, 0.138 and 0.293, against 0.062, 0.104 and 0.233 in the data. Movement follows the strategy mix of
+Hashimoto et al.~\cite{hashimoto2022} on the real terrain with Tobler walking speeds~\cite{tobler1993}; a quarter of
+subjects are still moving when the search starts. The person is never placed outside the search area by design.
+
+\subsection{Planner versus truth}\label{sec:calib}
+The planner never reads the simulator's state; it sees only packets that reach it. Its detection model must still
+agree with what the simulator does, or the planner optimises the wrong world. A calibration harness flies single
+passes at fixed lateral offsets from a person in forest cells and compares the truth probability of a confirmed true
+track with the planner's pass probability of detection (POD) and with the negative evidence its belief records
+(Table~\ref{tab:calib}). The planner's POD agrees with truth within the 95\,\% interval on every row, and the harness
+is re-run after every world change and for every airframe class and camera tier of the fleet study. During
+development it found two belief bugs and one truth-geometry bug.
+
+\begin{table}[t]
+\centering
+\caption{Planner pass POD against truth for one pass over forest cells, 400 passes per row, good thermal contrast
+unless noted. Truth: probability of a confirmed true track; model: the planner's pass POD; belief: negative evidence
+credited at the person's cell (comparable on the random-offset rows).}
+\label{tab:calib}
+\footnotesize
+\input{figures/calib_table}
+\end{table}
+
+%=====================================================================================================================
+\section{Planner}\label{sec:planner}
+
+\subsection{Belief}
+Each connected cluster of drones, and the base, holds a posterior over the person's 25\,m cell, mixed over stationary
+and moving modes. Negative evidence is credited per pass: each cell a drone flies past is multiplied by one minus the
+planner's pass POD, averaged over the cell, once per cell, pass and drone. A detection is a likelihood ratio with the
+reported position blurred by the reporter's drift. Clusters exchange look logs rather than posteriors when they merge,
+so no evidence is counted twice. A per-teammate filter over \{alive in range, alive out of range, failed\} reads
+silence against the link model's prediction along the teammate's last plan: silence where a link was predicted is
+evidence of failure; silence in a predicted shadow is not.
+
+\subsection{Macro-actions and base policies}
+Decisions are taken per drone when a macro-action ends, a packet arrives, a link changes or a detection occurs.
+\texttt{SEARCH}$(b,\beta,v)$ flies a boustrophedon over a 100\,m block $b$ in band $\beta\in\{$under, above$\}$ at
+speed $v$; \texttt{CONFIRM} re-flies a reported position from new viewpoints over the drift disc; \texttt{REPORT}
+climbs through a gap or flies to a predicted link point; \texttt{RELAY} hovers above the canopy; \texttt{SWAP}
+returns for a pack.
+
+The base policy, \emph{GreedyRate}, is an index rule in the tradition of discrete search. It scores each block by
+posterior mass times POD divided by a power of the time to reach and search it, weights under-canopy blocks, subtracts
+a hazard price, claims blocks through the communication graph so that teammates do not overlap, and returns for a
+pack with a margin. Its time model and its executor both use above-canopy transit; an early executor bug, which sent
+searchers through the canopy between blocks and aborted most visits, had halved this baseline before it was fixed.
+Three communication-aware baselines share GreedyRate's search machinery and add their own connectivity mechanism:
+\emph{Connected} takes only blocks with predicted link probability at least $1-\varepsilon$ to the base or a relay,
+with relays forming a chain~\cite{varadharajan2020,ziavras2026}; \emph{Rendezvous} requires mesh contact every $T_R$
+seconds and after strong detections~\cite{hollinger2012,banfi2018}; \emph{ReturnRule} returns to report by the
+PRoID test on undelivered belief mass~\cite{kim2026proid}. Sector lawnmowers under and above the canopy, laid out in
+equal-area tiles around the IPP, are the analogue of field practice~\cite{iamsar,koester2008}.
+
+\subsection{Closed-form expected cost}\label{sec:J}
+Consider a deterministic base policy $\pi$ for the team and the planning model: a stationary person with posterior
+$m_j$ over blocks, pass detections with probability $p$ that depends on block, band, speed and conditions, a predicted
+delivery delay $D_j$ from block $j$ (zero where the link is predicted up, else the climb and flight to a predicted link
+point or the base), a review delay $T_{\mathrm{rev}}$ and recall $r$. Until the first detection the team's belief
+changes only through misses, and the misses are the same in every scenario in which the person has not yet been found.
+Hence the actions $\pi$ takes before the first detection do not depend on where the person is: they form a fixed list
+of visits $(j,k)$ to block $j$ ending at time $t_{jk}$ with POD $p_{jk}$, and
+\begin{multline}\label{eq:J}
+J(\pi) = \sum_j m_j \sum_k p_{jk}\prod_{l<k}(1-p_{jl})\\
+\times\big(t_{jk} + D_j + T_{\mathrm{rev}} + (1-r)V_{\mathrm{f}}\big)\\
+ + P_{\mathrm{miss}}(H)\,\big(H + \Vmiss\big) + c_L\,\E_\pi[L],
+\end{multline}
+where $P_{\mathrm{miss}}(H)$ is the probability of no detection by the horizon, $V_{\mathrm{f}}$ the cost of a
+rejected review and $\E_\pi[L]$ the expected losses from the hazard integrated along the planned paths, with the
+probability that each teammate is alive taken from the status filter. $T_{\mathrm{rev}}$ comes from a fluid model of
+the priority review queue. Equation~\eqref{eq:J} is an exact expectation under the planning model and needs no
+sampling, so a decision's candidates can be compared on the same expected cost.
+
+\subsection{Rollout over roles}\label{sec:roles}
+Every five minutes the base, using its own knowledge of the team, considers keeping the current roles or flipping one
+drone between relay and searcher (perching anchors and drones not heard from are excluded). Each assignment is scored
+by~\eqref{eq:J} with the searchers on the base policy from their claimed blocks, the relays at the base policy's relay
+point drawing packs from the shared pool, and the delivery delays $D_j$ that those relays imply. Because the greedy
+base responds sharply to small changes, each assignment is evaluated on $K=4$ paired perturbations of the teammates'
+next decision times, and a flip is issued only if its mean cost is lower than keeping the current roles by more than
+two paired standard errors and by 0.2\,\% of $J$. The current assignment is always a candidate, so the issued
+assignment never has a higher model cost. Between role decisions the base policy executes everything else. The same
+wrapper applies to any GreedyRate-family base, including the communication-aware baselines; for those its role model
+uses GreedyRate's search model, an approximation of the base it wraps.
+
+The role decision is the one the architecture leaves open: whether a drone above the canopy is worth more as a link
+or as another pair of eyes. Its cost gaps are thousands of seconds (a fourth search swath against longer delivery
+delays), far larger than those between search blocks. Two properties of the role model bound what it can show. Its
+searchers plan on one shared posterior, as if perfectly coordinated, so a relay's only value in the model is faster
+delivery of a detection. And with short packs that value is small (Section~\ref{sec:neg}), so at 3+1 the role
+rollout acts mostly as a choice of team composition: it turns the relay into a searcher early in most missions. A
+static team of four searchers is therefore the control that separates a composition effect from the value of deciding
+roles in flight (Section~\ref{sec:results}).
+
+\subsection{Block-level rollout (ablation)}
+The same machinery can make every block choice: at each decision, agent $i$ scores the base policy's top four blocks
+per band by~\eqref{eq:J}, with agents $1,\dots,i-1$ fixed to their chosen actions and the rest following the base
+policy, and keeps the best~\cite{bertsekas2021}. This is the textbook multi-agent rollout, and it inherits the
+cost-improvement property under the planning model. We keep it as an ablation (\emph{block+role rollout}) because, as
+Section~\ref{sec:neg} shows, its improvements do not survive contact with the world.
+
+\subsection{Glimpse responder}
+When a searcher holds a detection that has not been delivered it chooses among continuing (and delivering at the first
+predicted link on its plan), transmitting from the cheapest point within 600\,m whose predicted link is up, and
+confirming first by re-flying the spot. It minimises
+$P(\text{true})\,\E[\text{time to actionable}\mid\text{true}] + (1-P(\text{true}))\,t_{\mathrm{lost}}/N_s$, using
+the drone's own knowledge, its predicted links, the chip's transfer time at the radio's goodput, and a confirm cost that
+depends on its airframe.
+
+\subsection{Detection pipeline, chosen by evidence}\label{sec:pipeline}
+The ground station ranks chips by a posterior probability that the chip is the person. The first score (v1) combined
+the detector confidence, the posterior mass near the reported position and the false-track rate; it counted the track
+confirmation twice and was about twenty times overconfident against the observed base rate. The final score (v2) is a
+rate ratio per metre of flight: posterior density times the track-level sweep width, against confirmed false alarms
+per look times looks per metre, times the confirmation likelihood. It is close to calibrated, so it supports a value
+rule for leads: a drone confirms a lead only if $P(\text{person})\cdot\Delta P(\text{accept})$ exceeds the rate at
+which search would otherwise gain $\POS$, times the detour and confirm time. Every policy, including the lawnmowers,
+uses the same pipeline: v2 score, value rule, no reviewer memory and no re-check of rejected leads.
+Table~\ref{tab:pipeline} gives the evidence; Section~\ref{sec:neg} discusses what it implies.
+
+%=====================================================================================================================
+\section{Learning: A Distilled Role Scorer}\label{sec:learning}
+Rollout is a strong teacher: its decisions are traceable and its cost-improvement property holds over any base
+policy. Learning makes it cheap. We log the role rollout's decisions on development seeds (for each decision, the
+features of keeping the roles and of each legal flip, the rollout cost of each, and the choice), and train a small
+per-candidate network (two hidden layers of 64 and 32 units) with a listwise imitation loss on the choice plus a
+regression of each candidate's cost advantage. Features are quantities available both at a real decision and inside
+the planning model: the drone's energy and distance to the base, the number of searchers and relays after the flip,
+the posterior mass reachable under and above the canopy with and without the relay's delivery tables, the review
+backlog, the remaining time, darkness, wind and pack wait. Models are trained and evaluated leave-one-forest-out, and
+missions are collected with DAgger so that the teacher labels the states the learned policy visits. The learned
+policy (\emph{learned roles}) makes the role decision with one forward pass per candidate and no simulation.
+
+The first distillation round, on block decisions, shaped this design. A block scorer closed only about
+\devnum{10\,\%} of the in-model cost gap between the base policy and the teacher on held-out forests, and a policy that
+used learned blocks with the base policy's roles was worse than the base (\devnum{$-0.0025\pm0.0016$} $\POS$), while
+learned blocks combined with the teacher's role rollout matched the teacher (\devnum{$-0.0005\pm0.0014$}) at
+\devnum{7.6$\times$} faster block decisions. Those two numbers pointed to the role decision as the teacher's real
+contribution, which the attribution study in Section~\ref{sec:neg} confirmed. Held-out results for the learned role
+scorer are in Table~\ref{tab:main}.
+
+%=====================================================================================================================
+\section{Evaluation Protocol}\label{sec:eval}\label{sec:protocol}
+
+\textbf{Policies.} The method is rollout over roles around the tuned base policy, where the base is the family that
+won a paired development evaluation of all tuned families on the v1.1 world, together with a cross-evaluation of
+the tuned knob sets on one fresh paired seed block (\TBD{method.base}). We compare it with its base alone; the static
+control, GreedyRate with four searchers and no relay, paired seed by seed with the 3+1 missions; the tuned GreedyRate
+rule; the tuned Connected, Rendezvous and ReturnRule baselines; the tuned lawnmowers; block+role
+rollout; GreedyRate with a hand-designed role heuristic (relay duty to the drones with the most station time per unit of
+search rate); and the learned role scorer.
+
+\textbf{Equal tuning.} Every family is tuned by CMA-ES~\cite{hansen2016} with the same budget: 8 generations of 13
+candidates on 32 shared development seeds per generation (common random numbers, a fresh seed block each generation),
+on $\mathrm{obj}$ with the 3+1 team over 3\,h. This stage ran on the world before persistent clutter and before the
+stress-suite fixes, identically for every family. The lawnmowers were re-tuned with the same budget after a fairness fix
+(Section~\ref{sec:stress}). Rollout over roles adds no tuned knobs and inherits its base policy's, which is
+conservative against the method. A second-stage tune of the detection pipeline was planned and cancelled: on the
+stratified realized cost its confidence interval was about $\pm$13\,000\,s per arm, so it would have tuned noise.
+The pipeline was fixed by evidence instead (Section~\ref{sec:pipeline}) and is identical for every family. The
+detector threshold was a stage-1 knob, but blank missions contain no true chips, so stage 1 could see only its
+false-alarm cost; the finals therefore run every family at 0.25, the operating point at which the false-alarm and
+track models were measured, and report 0.1 as a sensitivity.
+
+\textbf{Held-out forests and seeds.} Final numbers come from 12 held-out forest sites in two sets of six (A and B), both
+drawn from the same three forest classes as the development sites and reported separately, with \TBD[N]{eval.n_seeds} seeds per regime assigned round-robin to sites, disjoint from all development
+seeds and run once after the method cut-off. The base is at the IPP for half of the seeds and 1.5\,km away for the
+other half, assigned so that site and base distance are not confounded. Regimes are the 3+1 team (\emph{N3R1}), four
+searchers without a relay (\emph{N4R0}), and a regime chosen in advance, by a development screen, for links that
+bind (\TBD{fin.LB.regime}), run with the real and with perfect communication. One disclosure: during development, a dry run of the stress-suite launcher
+ran three short missions on set-B site E2h (Three Sisters); one row (no find) was seen. No tuning or method choice used
+it, and nothing else touched a held-out site before the cut-off.
+
+\textbf{Pairing and metrics.} Seeds are paired across policies: same site, subject, weather window and random streams.
+Each seed runs a blank mission (for $\POS(t)$, $\mathrm{obj}$, $\mathrm{obj}_{\mathrm{act}}$) and a real-subject
+mission (for the realized cost~\eqref{eq:cost}, the unconditional find rate
+$P(T\le H) = P(T\le H\mid\text{in tile})(1-\pout)$, the detection-to-actionable latency, losses and false
+dispatches). We report means with 95\,\% intervals ($\pm1.96$ standard errors); differences between policies use the
+paired standard error of per-seed differences. A coverage bound, an upper bound on blank-mission $\POS(t)$ that relaxes
+travel between cells, links, exclusivity and hazard but keeps airtime and energy from the packs and chargers, is shown
+alongside every result.
+
+\textbf{Confirmatory and exploratory.} The held-out comparisons of the method against its base and against the best
+tuned baseline in N3R1 are confirmatory. Everything labelled with a dagger (\devnum{x}) is a development measurement
+used to build the method; the fleet study and the stress suite are exploratory.
+
+%=====================================================================================================================
+\section{Results on Held-Out Forests}\label{sec:results}
+\todo{All numbers in this section come from results/final/final (eval\_final.py --preset final) on held-out forests
+after the 10:00Z cut-off. Red brackets are open; their keys are listed in results\_keys.md.}
+
+\begin{table*}[t]
+\centering
+\caption{Held-out results, 3+1 team (N3R1), 3\,h, \TBD[N]{eval.n_seeds} paired seeds on 12 held-out forests (sets A
+and B pooled). $P$: probability that a human-confirmed find reaches the base within 3\,h, $\times(1-\pout)$. Cost:
+realized cost~\eqref{eq:cost}. $\mathrm{obj}_{\mathrm{act}}$, obj: blank-mission objectives (Section~\ref{sec:objective}),
+minutes. POS/bnd: $\POS(H)$ over the coverage bound (ratio of means). Static: GreedyRate with four searchers
+and no relay (N4R0), paired on the same seeds. Detector threshold 0.25 for every policy. Means $\pm$ 95\,\% CI.}
+\label{tab:main}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+policy & $P$ & cost (min) & $\mathrm{obj}_{\mathrm{act}}$ (min) & obj (min) & $\POS(H)$ & POS/bnd & lost & false disp. \\
+\midrule
+rollout over roles (method) & \TBD[--]{fin.N3R1.method.found} & \TBD[--]{fin.N3R1.method.cost} & \TBD[--]{fin.N3R1.method.objact} & \TBD[--]{fin.N3R1.method.obj} & \TBD[--]{fin.N3R1.method.pos} & \TBD[--]{fin.N3R1.method.posb} & \TBD[--]{fin.N3R1.method.lost} & \TBD[--]{fin.N3R1.method.fd} \\
+learned roles (no rollout) & \TBD[--]{fin.N3R1.learned.found} & \TBD[--]{fin.N3R1.learned.cost} & \TBD[--]{fin.N3R1.learned.objact} & \TBD[--]{fin.N3R1.learned.obj} & \TBD[--]{fin.N3R1.learned.pos} & \TBD[--]{fin.N3R1.learned.posb} & \TBD[--]{fin.N3R1.learned.lost} & \TBD[--]{fin.N3R1.learned.fd} \\
+block+role rollout & \TBD[--]{fin.N3R1.roxcraq.found} & \TBD[--]{fin.N3R1.roxcraq.cost} & \TBD[--]{fin.N3R1.roxcraq.objact} & \TBD[--]{fin.N3R1.roxcraq.obj} & \TBD[--]{fin.N3R1.roxcraq.pos} & \TBD[--]{fin.N3R1.roxcraq.posb} & \TBD[--]{fin.N3R1.roxcraq.lost} & \TBD[--]{fin.N3R1.roxcraq.fd} \\
+GreedyRate + role heuristic & \TBD[--]{fin.N3R1.rulerole.found} & \TBD[--]{fin.N3R1.rulerole.cost} & \TBD[--]{fin.N3R1.rulerole.objact} & \TBD[--]{fin.N3R1.rulerole.obj} & \TBD[--]{fin.N3R1.rulerole.pos} & \TBD[--]{fin.N3R1.rulerole.posb} & \TBD[--]{fin.N3R1.rulerole.lost} & \TBD[--]{fin.N3R1.rulerole.fd} \\
+\midrule
+GreedyRate (tuned) & \TBD[--]{fin.N3R1.rule.found} & \TBD[--]{fin.N3R1.rule.cost} & \TBD[--]{fin.N3R1.rule.objact} & \TBD[--]{fin.N3R1.rule.obj} & \TBD[--]{fin.N3R1.rule.pos} & \TBD[--]{fin.N3R1.rule.posb} & \TBD[--]{fin.N3R1.rule.lost} & \TBD[--]{fin.N3R1.rule.fd} \\
+Connected (tuned) & \TBD[--]{fin.N3R1.connected.found} & \TBD[--]{fin.N3R1.connected.cost} & \TBD[--]{fin.N3R1.connected.objact} & \TBD[--]{fin.N3R1.connected.obj} & \TBD[--]{fin.N3R1.connected.pos} & \TBD[--]{fin.N3R1.connected.posb} & \TBD[--]{fin.N3R1.connected.lost} & \TBD[--]{fin.N3R1.connected.fd} \\
+Rendezvous (tuned) & \TBD[--]{fin.N3R1.rendezvous.found} & \TBD[--]{fin.N3R1.rendezvous.cost} & \TBD[--]{fin.N3R1.rendezvous.objact} & \TBD[--]{fin.N3R1.rendezvous.obj} & \TBD[--]{fin.N3R1.rendezvous.pos} & \TBD[--]{fin.N3R1.rendezvous.posb} & \TBD[--]{fin.N3R1.rendezvous.lost} & \TBD[--]{fin.N3R1.rendezvous.fd} \\
+ReturnRule (tuned) & \TBD[--]{fin.N3R1.returnrule.found} & \TBD[--]{fin.N3R1.returnrule.cost} & \TBD[--]{fin.N3R1.returnrule.objact} & \TBD[--]{fin.N3R1.returnrule.obj} & \TBD[--]{fin.N3R1.returnrule.pos} & \TBD[--]{fin.N3R1.returnrule.posb} & \TBD[--]{fin.N3R1.returnrule.lost} & \TBD[--]{fin.N3R1.returnrule.fd} \\
+lawnmower under (tuned) & \TBD[--]{fin.N3R1.mowunder.found} & \TBD[--]{fin.N3R1.mowunder.cost} & \TBD[--]{fin.N3R1.mowunder.objact} & \TBD[--]{fin.N3R1.mowunder.obj} & \TBD[--]{fin.N3R1.mowunder.pos} & \TBD[--]{fin.N3R1.mowunder.posb} & \TBD[--]{fin.N3R1.mowunder.lost} & \TBD[--]{fin.N3R1.mowunder.fd} \\
+lawnmower above (tuned) & \TBD[--]{fin.N3R1.mowabove.found} & \TBD[--]{fin.N3R1.mowabove.cost} & \TBD[--]{fin.N3R1.mowabove.objact} & \TBD[--]{fin.N3R1.mowabove.obj} & \TBD[--]{fin.N3R1.mowabove.pos} & \TBD[--]{fin.N3R1.mowabove.posb} & \TBD[--]{fin.N3R1.mowabove.lost} & \TBD[--]{fin.N3R1.mowabove.fd} \\
+\midrule
+method $-$ its base (paired) & \TBD[--]{fin.N3R1.d.method.base.found} & \TBD[--]{fin.N3R1.d.method.base.cost} & \TBD[--]{fin.N3R1.d.method.base.objact} & \TBD[--]{fin.N3R1.d.method.base.obj} & \TBD[--]{fin.N3R1.d.method.base.pos} & & \TBD[--]{fin.N3R1.d.method.base.lost} & \TBD[--]{fin.N3R1.d.method.base.fd} \\
+method $-$ best baseline (paired) & \TBD[--]{fin.N3R1.d.method.best.found} & \TBD[--]{fin.N3R1.d.method.best.cost} & \TBD[--]{fin.N3R1.d.method.best.objact} & \TBD[--]{fin.N3R1.d.method.best.obj} & \TBD[--]{fin.N3R1.d.method.best.pos} & & \TBD[--]{fin.N3R1.d.method.best.lost} & \TBD[--]{fin.N3R1.d.method.best.fd} \\
+method $-$ 4-searcher GreedyRate (static) & \TBD[--]{fin.N3R1.d.method.rule4.found} & \TBD[--]{fin.N3R1.d.method.rule4.cost} & \TBD[--]{fin.N3R1.d.method.rule4.objact} & \TBD[--]{fin.N3R1.d.method.rule4.obj} & \TBD[--]{fin.N3R1.d.method.rule4.pos} & & \TBD[--]{fin.N3R1.d.method.rule4.lost} & \TBD[--]{fin.N3R1.d.method.rule4.fd} \\
+block+role $-$ method (paired) & \TBD[--]{fin.N3R1.d.roxcraq.method.found} & \TBD[--]{fin.N3R1.d.roxcraq.method.cost} & \TBD[--]{fin.N3R1.d.roxcraq.method.objact} & \TBD[--]{fin.N3R1.d.roxcraq.method.obj} & \TBD[--]{fin.N3R1.d.roxcraq.method.pos} & & \TBD[--]{fin.N3R1.d.roxcraq.method.lost} & \TBD[--]{fin.N3R1.d.roxcraq.method.fd} \\
+learned $-$ method (paired) & \TBD[--]{fin.N3R1.d.learned.method.found} & \TBD[--]{fin.N3R1.d.learned.method.cost} & \TBD[--]{fin.N3R1.d.learned.method.objact} & \TBD[--]{fin.N3R1.d.learned.method.obj} & \TBD[--]{fin.N3R1.d.learned.method.pos} & & \TBD[--]{fin.N3R1.d.learned.method.lost} & \TBD[--]{fin.N3R1.d.learned.method.fd} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Main comparison}
+Table~\ref{tab:main} gives the held-out results for the 3+1 team. Against its tuned base, rollout over roles changes
+the actionable objective by \TBD{fin.N3R1.d.method.base.objact} minutes and $\POS(H)$ by
+\TBD{fin.N3R1.d.method.base.pos}; against the best tuned baseline (\TBD{fin.N3R1.best.name}) the differences are
+\TBD{fin.N3R1.d.method.best.objact} minutes and \TBD{fin.N3R1.d.method.best.pos}. On real subjects the realized cost
+differs by \TBD{fin.N3R1.d.method.base.cost} minutes against the base, and the find rates are
+\TBD{fin.N3R1.method.found} and \TBD{fin.N3R1.base.found}; with finds in a few percent of missions, the realized
+difference is expected to be within its interval even where the blank objectives separate. The tuned lawnmowers
+reach \TBD{fin.N3R1.mowunder.pos} (under) and \TBD{fin.N3R1.mowabove.pos} (above) of $\POS(H)$ against
+\TBD{fin.N3R1.method.pos} for the method, and every policy stays below the coverage bound (POS/bound
+\TBD{fin.N3R1.method.posb} for the method). \todo{write the result paragraph from the numbers: what the gain is made of
+(roles flipped in what share of missions, when), and state any loss to a baseline plainly.}
+
+\textbf{Development history of the comparison.} On development seeds the tuned communication-aware baselines reached
+$\POS(H)$ of \devnum{0.115--0.121} against \devnum{0.091} for the tuned GreedyRate rule. These are in-sample tuning
+scores on seed blocks that differ by family, so they are neither paired nor out of sample. The base of the method was
+therefore chosen by a paired evaluation of every tuned family on the v1.1 world and a cross-evaluation of the knob
+sets on one fresh paired block, rather than fixed in advance as GreedyRate: \TBD{method.base.evidence}. A tuned baseline outperforming the
+original base policy is a result in its own right, and it is why the method is defined as a wrapper around the
+strongest tuned base.
+
+\textbf{Team composition or role decisions?} Because the role rollout usually turns the relay into a searcher within
+the first minutes, much of its gain could come from flying four searchers rather than from deciding roles in flight.
+The static control answers this: the method at 3+1 against GreedyRate with four searchers and no relay, paired on the
+same seeds, differs by \TBD{fin.N3R1.d.method.rule4.objact} minutes of $\mathrm{obj}_{\mathrm{act}}$,
+\TBD{fin.N3R1.d.method.rule4.pos} in $\POS(H)$ and \TBD{fin.N3R1.d.method.rule4.cost} minutes of realized cost.
+\todo{state plainly what this shows: if the difference is within its interval, the 3+1 gain is a composition
+effect and the claim for in-flight role decisions rests on the regimes where links bind.}
+
+\textbf{Where links bind.} In the links-bind regime (\TBD{fin.LB.regime}), perfect communication gains
+\TBD{fin.LB.d.perfect.real.objact} minutes of $\mathrm{obj}_{\mathrm{act}}$ and \TBD{fin.LB.d.perfect.real.pos} in
+$\POS(H)$ over the real radio for the tuned base, which bounds what any connection decision can gain there. The method
+differs from its base by \TBD{fin.LB.d.method.base.objact} minutes and from the static control by
+\TBD{fin.LB.d.method.rule4.objact}.
+
+\textbf{Held-out sets and regimes.} The method's paired difference in $\mathrm{obj}_{\mathrm{act}}$ against its base
+is \TBD{fin.N3R1A.d.method.base.objact} minutes on set A and \TBD{fin.N3R1B.d.method.base.objact} on set B. Without a relay (N4R0), where the role decision has nothing to flip unless a
+searcher becomes a relay, the difference is \TBD{fin.N4R0.d.method.base.objact} minutes and the losses are
+\TBD{fin.N4R0.method.lost} against \TBD{fin.N4R0.base.lost} drones per mission. Re-scored with no charge for lost
+drones and with three times the charge, the method's cost difference against its base is
+\TBD{fin.N3R1.d.method.base.cost0} and \TBD{fin.N3R1.d.method.base.cost1800} minutes.
+
+\textbf{Detector operating point.} At threshold 0.1 instead of 0.25 the method's objective is
+\TBD{fin.thr01.method.objact} minutes, its difference from its base \TBD{fin.thr01.d.method.base.objact} and its
+realized cost difference \TBD{fin.thr01.d.method.base.cost}; false dispatches are \TBD{fin.thr01.method.fd} per
+mission against \TBD{fin.N3R1.method.fd} at 0.25.
+
+\textbf{Learned roles.} The distilled role scorer, with no rollout at decision time, differs from the role rollout by
+\TBD{fin.N3R1.d.learned.method.objact} minutes of $\mathrm{obj}_{\mathrm{act}}$ and from the base by
+\TBD{fin.N3R1.d.learned.base.objact}, while taking \TBD{learn.speedup} less planning time per role decision.
+\todo{state whether the learned scorer transfers to set B.}
+
+\subsection{From detection to responders}
+The funnel from a true detection to an actionable find decides real outcomes. On held-out real-subject missions, the
+median delay from the first true detection to actionable information is \TBD{fin.N3R1.method.lat} minutes for the
+method, of which a share \TBD{fin.N3R1.method.link} is delivery (holding plus transit) and the rest is review. On
+development missions a true chip waited a median of \devnum{42\,s} for review (90th percentile \devnum{160--300\,s}),
+the operator was busy \devnum{96\,\%} of the time with about \devnum{900} chips unreviewed at 3\,h, and no true chip
+was dropped from the queue (\devnum{0 of 142}). The reviewer's speed therefore does not limit finds; detection does
+(only \devnum{6.7\,\%} of development missions produce any true chip in 3\,h), and so does reviewer recall: a find is
+lost when the operator rejects every true chip.
+
+%=====================================================================================================================
+\section{What Did Not Help, and Why}\label{sec:neg}
+Four mechanisms that one would expect to help did not. Each is a finding about the problem, and each changed the
+method.
+
+\textbf{Block-level rollout is defeated by model bias.} With untuned knobs on 24 paired development seeds, the
+textbook block+role rollout improved $\POS(H)$ over the base rule by \devnum{$+0.0090\pm0.0033$}, but GreedyRate's own
+blocks with only the role rollout improved it by \devnum{$+0.0112\pm0.0027$}, in all six forests; the block decisions
+added nothing (block+role minus role-only \devnum{$-0.0022\pm0.0019$}). On the actionable objective the two were
+\devnum{$-804\pm367$} and \devnum{$-1128\pm332$}\,s against the rule, and block+role rollout was
+\devnum{$+323\pm246$}\,s worse than role rollout alone. In about \devnum{90\,\%} of missions the role rollout turned
+the relay into a searcher five minutes into the mission.
+
+To find out why the block decisions failed we forked missions at block decisions where the rollout departed from the
+base and ran both branches to the end on common random numbers. Over \devnum{187} forks the model predicted
+\devnum{$-51$\,s} per departure and the world returned \devnum{$+3\pm59$\,s}. Summed over the \devnum{146} departures of
+a mission, the model predicted a gain of \devnum{$6787\pm1034$\,s} and the world returned a loss of
+\devnum{$323\pm246$\,s} against role rollout alone: about seven combined standard errors apart. This is not noise that
+more samples would average away; the planning model is biased at the scale of block choices. We identified three
+sources. First, the expected cost~\eqref{eq:J} uses the claim discount, a coordination heuristic, as if it were the
+probability that the person is in a block, so blocks claimed by teammates count as nearly empty mass. Second, the
+in-model timeline omits the confirm and report legs that the executed policy flies after a lead, so it misprices
+blocks far from a link. Third, the belief mixes stationary and moving modes, but the scored $\POS$ assumes a
+stationary subject. Each favours a different block from the one the world rewards, and together they dominate cost gaps
+of tens of seconds. The cost-improvement property is a statement about the planning model; it transfers to the world
+only as far as the model is unbiased for the decisions it ranks. Removing the three biases is future work. A fix to
+the energy accounting of aborted visits, found during this analysis, had no measurable closed-loop effect. Without a
+relay (4+0), block rollout did help through crash avoidance (\devnum{$-510\pm184$\,s}, drones lost
+\devnum{0.96$\to$0.46}) by moving search above the canopy. That is a price on hazard which a tuned base can also learn,
+and the held-out N4R0 regime tests it against the tuned base.
+
+\textbf{More confirmation never raised finds.} Conditioning on missions that produce at least one true chip
+(\devnum{44} of \devnum{662} screened development seeds, $P={}$\devnum{$0.0665\pm0.019$}), lowering the confirmation
+threshold, which makes drones confirm more leads, never raised the find rate given a true chip in any policy family
+(v1 at threshold 0.05 against 0.5: \devnum{$-0.09\pm0.17$}, cost \devnum{$+9.0\pm16.2$\,k\,s}). The reason is the
+funnel: a true chip is reviewed in about 45\,s and the mission ends at the first acceptance, so extra chips matter only
+after a recall reject. With the calibrated score the value rule's threshold is about \devnum{0.002}, which in practice
+means confirming almost nothing, and it is indistinguishable from never confirming.
+
+\textbf{Re-checking rejected leads did not help.} A rejected true chip used to be forgotten, so we gave each rejected
+spot a lead mass $P(\text{person}\mid\text{rejections})$, cut by later misses, that the planner could choose to
+re-search. At the default threshold it never fired under the calibrated score; at a value-rule threshold it changed the
+find rate given a true chip by \devnum{$+0.026\pm0.026$} (GreedyRate) and \devnum{$+0.000\pm0.041$} (role rollout).
+
+\textbf{Reviewer memory did not help.} Letting the reviewer remember rejected spots (with the risk that a rejected chip
+was the person priced in) tripled confirmation time under the overconfident score
+(\devnum{$-0.010\pm0.002$} $\POS$) and changed the cost given a true chip by \devnum{$+2.0\pm4.1$\,k\,s} under the
+calibrated one. A third of reviewed false chips (\devnum{34\,\%}) are repeat reviews of a known clutter object, a real
+inefficiency at the queue that the calibrated score already ranks low.
+
+\textbf{With short packs, every drone is a data mule.} On development forests with an earlier hand-set rule, perfect
+communication gained nothing over the real radio for four searchers without a relay (\devnum{$-0.0017\pm0.0017$}
+$\POS$, 159 paired seeds), removing the radio cost \devnum{$0.039\pm0.004$}, and two relays were worth less than two
+more searchers (6+2 against 8+0: \devnum{$-0.0105\pm0.0022$}). With 12--15 minutes of endurance, every drone returns to
+the base about every quarter hour, so the swap cycle already bounds how long a detection waits. This is an endurance
+effect, not a property of forests, and it is the reason for the fleet study.
+
+\begin{table}[t]
+\centering
+\caption{Detection pipeline evidence (development; v1.1 world, untuned GreedyRate, 3+1, 3\,h). $C$: missions with at
+least one true chip.}
+\label{tab:pipeline}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+evidence & v1 score & v2 score \\
+\midrule
+AUC, true vs false chips & \devnum{0.954} & \devnum{0.995} \\
+true chip ranked first at submission & \devnum{0.43} & \devnum{0.64} \\
+mean score vs base rate & \devnum{20$\times$ over} & \devnum{$\approx$ calibrated} \\
+submission $\to$ review (median) & \devnum{45\,s} & \devnum{44\,s} \\
+more confirming: $\Delta$ found$\mid C$ & \devnum{$-0.02$ to $-0.09$} & \devnum{$-0.02$ to $-0.09$} \\
+reviewer memory: $\Delta$ cost$\mid C$ & \devnum{inflates confirms} & \devnum{$+2.0\pm4.1$\,k\,s} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+%=====================================================================================================================
+\section{Fleet Extension: Endurance, Size and Mixed Fleets}\label{sec:fleet}
+Short packs make relays nearly worthless and a remote base nearly fatal, and both are endurance effects. The fleet
+extension asks how the picture changes with longer endurance, more drones and mixed airframes, under the realism that
+keeps such a study honest: endurance costs size, a wider airframe has a shorter free path among trunks (lower safe
+speed), long GNSS-free sorties drift further, fixed wings cannot enter the canopy, and bigger cameras cost more when
+lost.
+
+\textbf{Airframe classes.} Besides the 2\,kg design (class A, 14.5\,min hover), the world contains a compact
+long-endurance quadrotor (C, Skydio X10 class, 28\,min mission endurance with payload and reserve, 142\,J/m under the
+canopy against 260 for A), a large multirotor (D, Matrice 350 with an H30T-class camera, 29\,min, 1.17\,m wide, so
+median safe speed 2.94 against 3.85\,m/s for A), a fixed-wing VTOL (E, 69\,min cruise, above the canopy only, minimum
+speed and turn radius enforced, confirms by a racetrack re-overflight) and tethered relays at the base (F). Mission
+endurance, not datasheet endurance, is used, and the planner, comms baselines, rollout, responder and look log are
+class-aware. Each class's pass model is calibrated against truth as in Table~\ref{tab:calib}, and the default fleet
+reproduces the core world bit for bit.
+
+\textbf{Design.} Paired seeds over development forests, blank missions with real-subject blocks where latency matters,
+GreedyRate with the tuned knobs and rollout over roles where marked: (H1) endurance at equal count, 4A against 4C with
+the base 1.5 and 3\,km out; (H3) coordination value against fleet size, GreedyRate against the same rule with claims
+ignored, at 2, 4 and 8 drones of class A and C; (H5) mixed fleets 1E+3A and 1D+3A against 4A; (H2) links: 6A+2 relays
+against 8A, and perfect against real radio for 4C at 3\,km.
+
+\begin{figure}[t]
+\centering
+\figorTBD{fleet.pdf}{results/fleet/study/study.json via make\_figs.py}
+\caption{Fleet study. $\POS(H)$ against fleet size for classes A and C with and without coordination (H3), and the
+endurance contrast at two base distances (H1). \todo{figure from fleet\_analyse output}}
+\label{fig:fleet}
+\end{figure}
+
+\textbf{Endurance.} At equal count, four C drones change $\POS(H)$ by \TBD{fleet.H1.4C-4A.b15.pos} against four A
+with the base 1.5\,km out and by \TBD{fleet.H1.4C-4A.b30.pos} with the base 3\,km out
+(interaction \TBD{fleet.H1.4C-4A.b30-b15.pos}). Rollout over roles changes $\POS(H)$ by
+\TBD{fleet.H1.RO-rule.4A.pos} for 4A and \TBD{fleet.H1.RO-rule.4C.pos} for 4C.
+
+\textbf{Coordination and fleet size.} The value of coordination (GreedyRate with claims against without) is
+\TBD{fleet.H3.coord.2A.pos}, \TBD{fleet.H3.coord.4A.pos} and \TBD{fleet.H3.coord.8A.pos} in $\POS(H)$ for 2, 4 and 8
+class-A drones, and \TBD{fleet.H3.coord.2C.pos}, \TBD{fleet.H3.coord.4C.pos} and \TBD{fleet.H3.coord.8C.pos} for class
+C; the duplicated coverage between drones that coordination removes is \TBD{fleet.H3.coord.8A.dup} at 8A.
+
+\textbf{Mixed fleets.} Replacing one A by a fixed wing (1E+3A) changes $\POS(H)$ by \TBD{fleet.H5.1E3A-4A.pos} and by a
+large multirotor (1D+3A) by \TBD{fleet.H5.1D3A-4A.pos}, against 4A; in closed and open canopy the 1E+3A difference is
+\TBD{fleet.H5.1E3A-4A.closed.pos} and \TBD{fleet.H5.1E3A-4A.open.pos}.
+
+\textbf{Links.} With eight drones, six searchers and two relays differ from eight searchers by
+\TBD{fleet.H2.6A2Ar-8A.pos} in $\POS(H)$ and by \TBD{fleet.H2.6A2Ar-8A.lat} minutes of detection-to-delivery latency.
+With longer endurance and a 3\,km base, perfect communication gains \TBD{fleet.H2.4Cb30.perfect-real.pos} over the
+real radio for 4C, against \devnum{$-0.0017\pm0.0017$} for short-endurance searchers near the base. \todo{one paragraph
+from the numbers: where do links begin to bind, and does the role decision move?}
+
+%=====================================================================================================================
+\section{Adversarial Stress Suite}\label{sec:stress}
+A separate worker, given the system description, the world requirements, the brief and the parameter sources but not
+the planner's tuning, attacked the system with \TBD[43]{stress.n_scenarios} scenarios in eight families (link,
+glimpse, failure, subject, detector, under-canopy flight, weather, coordination). Its findings were bugs in the world,
+the baselines or the planner; all were fixed, each behind a flag with a regression test, before the method cut-off, and
+the few that were properties rather than bugs are reported (Table~\ref{tab:stress}). Several made the world harder for the method or fairer to the baselines: the lawnmowers had
+been laid out around the base rather than the IPP; block claims had travelled through a global dictionary instead of
+the communication graph; the rollout read the truth about teammates' survival; and the responder priced delivery as
+instant, which on LoRa sent searchers into a loop of reporting (fixed: $\POS$ \devnum{0.012$\to$0.042}). After the cut-off
+the suite was re-run on the held-out sites.
+
+\begin{table}[t]
+\centering
+\caption{Stress-suite findings (all fixed before the cut-off). F: found in the first pass; N: found later.}
+\label{tab:stress}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lp{0.80\columnwidth}@{}}
+\toprule
+id & finding $\to$ fix \\
+\midrule
+F1 & transit energy charged on every plan re-issue during weather holds $\to$ charged once \\
+F2 & responder priced delivery as instant; LoRa report loop $\to$ chip transfer priced at goodput \\
+F3 & lawnmowers centred on the base, not the IPP $\to$ equal-area tiles at the IPP; re-tuned \\
+F4 & rollout read true teammate survival; claims bypassed the comms graph $\to$ status filter; claims per node \\
+F5 & blank objective blind to truth-side detector shifts $\to$ realized metrics primary in stress \\
+F6 & relay airtime not shared; link caches keyed too coarsely $\to$ one shared channel; radio-keyed caches \\
+N1 & no claim exchange before the first decision $\to$ contact at $t=0$ \\
+N2 & live-edited code on long-lived workers $\to$ static snapshots for every box run \\
+N4 & pixel-count knobs inert under the canopy $\to$ sensitivity reported above canopy only \\
+N5 & one rejection ends a find with re-check off $\to$ re-check evaluated (Section~\ref{sec:neg}) \\
+N8 & score-first queue has no ageing $\to$ checked under v2: no true chip dropped \\
+N9 & rollout keeps no relay, so relay failure is moot for it $\to$ reported \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On the held-out sites, the method's realized cost changes by \TBD{stress.ridge_lora.method.dcost} minutes against
+nominal behind a ridge on LoRa, \TBD{stress.burst_halow.method.dcost} under long burst outages,
+\TBD{stress.fail_rate.method.dcost} with random drone failures, \TBD{stress.walker.method.dcost} with a fast-moving
+subject, \TBD{stress.thermal_poor.method.dcost} with poor thermal contrast and \TBD{stress.hazard_hi_unknown.method.dcost}
+when the true hazard is higher than the planner believes. In the glimpse family, where the searcher that sees the
+person has no link to the base, the cost of the lost link appears mainly when the drone fails while holding the
+evidence (\TBD{stress.glimpse_lost_fail.method.dcost} minutes against the glimpse case without failure), because
+reporting otherwise delivers the chip within minutes. \todo{summary table of the held-out stress run: per family,
+method vs GreedyRate paired.}
+
+%=====================================================================================================================
+\section{Limitations}\label{sec:limits}
+The detector in the loop is a model fitted on public imagery, not a network run on rendered images: re-running key
+cases with images rendered in a 3-D forest and the actual detector was planned and not run, and neither was checking
+the fast flight tier against full dynamics. The environments are temperate forests in leaf-on and leaf-off seasons;
+snow, mountain and waterway environments need their own thermal, terrain and drift models and are not claimed. Human
+review uses one operator with published time per image and recall, drawn independently per chip; reviewer fatigue,
+which is reported but not quantified in the literature, is not modelled, and re-scoring chips at pick time (rather than
+at submission) is future work. Three radio parameters have no public measurement at sub-GHz under canopy and are
+swept: burst-outage duration, the single shared channel (spatial reuse would be optimistic), and the gain of raised
+tethered nodes. The canopy model reads about 30\,\% below inventory top heights, pending a co-located lidar check.
+The role model plans searchers on one shared posterior, as if perfectly coordinated, so it values a relay only for
+faster delivery; the block-level planning model carries the three biases of Section~\ref{sec:neg}. Perching anchors
+are modelled but not evaluated here. The world contains no data from the author's own flights.
+
+%=====================================================================================================================
+\section{Conclusion}
+\TBD[Conclusion: three to four sentences once the finals are in: what the public-data world makes possible; what
+rollout over roles delivered on held-out forests (n, CI) and against which baseline it won or lost; what the static
+control says about composition versus in-flight role decisions; why block-level lookahead fails (model bias); where links begin to bind as endurance grows.]{concl.text}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

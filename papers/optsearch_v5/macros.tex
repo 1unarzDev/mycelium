@@ -1,0 +1,34 @@
+% optsearch v5 paper macros.
+% \TBD[short]{key}: a number the held-out finals (or the fleet / stress runs) must produce. Prints the value if
+%   results_values.tex defines it (\defresult{key}{value}); otherwise a red placeholder: [short] if given, else the
+%   key itself, so every open number is visible and traceable in the PDF. Every key is listed in results_keys.md with
+%   its producer script and the exact file/field it is read from.
+% \result{key}{placeholder}: the older form of \TBD (explicit placeholder text). Kept for generated tables.
+% \devnum{value}: a development number (dev forests/seeds, before the method cut-off). Rendered in blue with a dagger.
+%   Never a headline result; each is a labelled diagnostic, and results_keys.md lists its source.
+% \todo{text}: an author note, rendered in orange. \finaltrue renders all of these plain (and \TBD must be resolved).
+\newif\iffinal \finalfalse
+\definecolor{resred}{rgb}{0.80,0.05,0.05}
+\definecolor{devblue}{rgb}{0.05,0.25,0.75}
+\definecolor{todoorange}{rgb}{0.85,0.45,0.0}
+\newcommand{\defresult}[2]{\expandafter\def\csname rv-#1\endcsname{#2}}
+\newcommand{\result}[2]{%
+  \expandafter\ifx\csname rv-#1\endcsname\relax
+    \iffinal #2\else\textcolor{resred}{[#2]}\fi
+  \else\csname rv-#1\endcsname\fi}
+\newcommand{\TBD}[2][]{%
+  \expandafter\ifx\csname rv-#2\endcsname\relax
+    \textcolor{resred}{[\if\relax\detokenize{#1}\relax{\scriptsize\ttfamily\detokenize{#2}}\else#1\fi]}%
+  \else\csname rv-#2\endcsname\fi}
+\newcommand{\devnum}[1]{\iffinal #1\else\textcolor{devblue}{#1$^{\dagger}$}\fi}
+\newcommand{\todo}[1]{\iffinal\else\textcolor{todoorange}{[TODO: #1]}\fi}
+% a figure that a later run produces: the PDF if it exists, else a framed placeholder naming the producer
+\newcommand{\figorTBD}[3][\columnwidth]{%
+  \IfFileExists{figures/#2}{\includegraphics[width=#1]{#2}}{%
+    \fbox{\parbox[c][0.45#1]{0.95#1}{\centering\textcolor{resred}{[figure \texttt{\detokenize{#2}}: #3]}}}}}
+% notation
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Pfound}{P_{\mathrm{found}}}
+\newcommand{\pout}{p_{\mathrm{out}}}
+\newcommand{\POS}{\mathrm{POS}}
+\newcommand{\Vmiss}{V_{\mathrm{miss}}}
