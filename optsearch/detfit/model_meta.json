@@ -1,0 +1,86 @@
+{
+ "schema": {
+  "formula": "logit p_frame = b0 + b_logpx*ln(px) + b_vis*vis + b_blur*blur_px + b_contrast*(contrast_C - 10)",
+  "p_frame": "probability that one frame (one look) yields a detection with confidence >= threshold that matches the person (IoU >= 0.3 or detection centre inside the person box)",
+  "inputs": {
+   "px": {
+    "unit": "pixels",
+    "def": "sqrt(person bounding-box area) at the DETECTOR INPUT resolution",
+    "detector_input": "640-px long side (RGB frames larger than 640 are downscaled; thermal frames used at native 640x512 / 512x512)",
+    "valid_range": "see fit_detail.<modality>.data.px_range (2nd-98th pct of fitted persons); outside it the logistic is an extrapolation"
+   },
+   "vis": {
+    "unit": "fraction [0,1]",
+    "def": "visible (unoccluded) fraction of the person",
+    "rgb_source": "VisDrone occlusion bins (0.95/0.75/0.25) + synthetic background-texture occluders",
+    "thermal_source": "synthetic occluders on HIT-UAV/AOS open-field persons only; check against AOS forest in checks.aos_forest_single_frame"
+   },
+   "blur_px": {
+    "unit": "pixels",
+    "def": "length of linear motion blur at the detector input (box PSF, random direction), synthesised on real frames",
+    "physics": "blur_px = f_px * v_perp * t_exp / range (translation) + f_px * omega * t_exp (rotation); f_px = 320/tan(HFOV/2) at 640 px width"
+   },
+   "contrast_C": {
+    "unit": "deg C",
+    "def": "person-background apparent temperature difference",
+    "status": "NOT identifiable: all thermal imagery is 8-bit AGC (non-radiometric); b_contrast = 0. AOS O5/O6 (low-contrast subjects) are reported separately in site_spread."
+   }
+  },
+  "fa_per_look": "false-positive detections per frame at the threshold (frames of the stated site; see fit_detail.<modality>.fa_per_look_source). FP per 1000 m^2 is in site_spread/roc where the frame footprint is known.",
+  "ci": "sim_coeffs_ci holds 2.5/97.5 percentile cluster-bootstrap intervals (resampling whole flights/days/sites/sequences).",
+  "site_spread": "per held-out dataset/site: recall and FA per frame at the threshold, plus b0_site = that site's own intercept with the pooled slopes fixed (the sim can draw b0 per site from these)."
+ },
+ "cameras_for_blur_and_px": {
+  "rgb": "OAK-D colour camera at 640 px width, HFOV 69 deg (sim assumption) -> f_px = 466; exposures considered 1/500-1/60 s",
+  "thermal": "640-px LWIR camera, HFOV 50 deg (FLIR Boson 640 class) -> f_px = 686; microbolometer time constant ~8-12 ms used as effective exposure (ASSUMED, to be sourced from the Boson datasheet)"
+ },
+ "datasets": [
+  {
+   "name": "HIT-UAV",
+   "use": "thermal fine-tuning (training days) and held-out-day evaluation",
+   "licence": "CC BY 4.0",
+   "source": "github.com/suojiashun/HIT-UAV-Infrared-Thermal-Dataset; Suo et al., Sci. Data 10:227 (2023)",
+   "holdout": "by flight day: 20210119 + 20210120 held out (official split leaks video frames)"
+  },
+  {
+   "name": "AOS (Search and Rescue with Airborne Optical Sectioning)",
+   "use": "thermal cross-dataset test: open field O1-O6, forest F0-F11 single frames; authors' in-domain YOLOv3 detections as reference",
+   "licence": "CC BY 4.0 (data), MIT (code, not run)",
+   "source": "Zenodo 3894773 (v2 record 4024677), Schedl, Kurmi, Bimber, Nat. Mach. Intell. 2020"
+  },
+  {
+   "name": "VisDrone2019-DET val + test-dev",
+   "use": "RGB: px, real occlusion bins, synthetic blur/occlusion",
+   "licence": "no licence file; dataset released for research (cite Zhu et al., TPAMI 44(11) 2021); fetched from the Ultralytics asset mirror",
+   "holdout": "no training on it; CIs resample its 137 sequences"
+  },
+  {
+   "name": "WiSARD v1 (subset)",
+   "use": "RGB and thermal wilderness site spread (no training)",
+   "licence": "MIT (project page)",
+   "source": "sites.google.com/uw.edu/wisard; Broyles, Hayner, Leung, IROS 2022"
+  },
+  {
+   "name": "NOMAD",
+   "use": "planned (visibility x distance); Google Drive quota blocked downloads on 2026-12-06",
+   "licence": "CC BY 4.0"
+  },
+  {
+   "name": "ForestPersons / ForestPersonsIR",
+   "use": "not used: gated on Hugging Face (login + terms), research-only CC BY-NC-SA 4.0",
+   "licence": "CC BY-NC-SA 4.0"
+  }
+ ],
+ "provenance": "No owner drone data. Code: optsearch/detfit/. Scores: results/detector/scores/*.csv. Note: docs/scouting/DETECTOR_2026-12-06.md.",
+ "notes": [
+  "Threshold 0.25 (Ultralytics default) for both modalities; operating_points gives point fits at 0.1/0.25/0.5 and roc gives recall/FA per site at those thresholds.",
+  "Detector input: px and blur_px are at the detector input. Thermal frames were used at native 640x512 (HIT-UAV) and 512x512 (AOS) and downscaled copies; RGB frames were downscaled to a 640-px long side (also 960/1280 for VisDrone, 1280/1920 for WiSARD). The sim's 640-px width matches the 640 runs.",
+  "b_contrast = 0: thermal contrast in deg C is not identifiable (non-radiometric 8-bit imagery). AOS O5/O6 shows that low-contrast subjects in the open drop to 13 % recall (site_spread b0_site about 4 logits lower); the sim's own contrast gate stays in charge.",
+  "Thermal b_vis is identified from real canopy occlusion using a warm-pixel visible-fraction proxy on AOS single frames (warmfrac.py); leave-one-forest-site-out predictions are in checks.thermal_leave_one_forest_site_out. The proxy assumes foliage is cold relative to the person; it merges occlusion with contrast and label misregistration. Synthetic occluders give a much weaker b_vis (checks.thermal_vis_synthetic_occluders), not used.",
+  "RGB b_vis comes from VisDrone occlusion bins (coarse: 0.95/0.75/0.25) pooled with synthetic occluders; both agree within CIs (checks.rgb_vis_real_vs_synthetic). No forest RGB data with visibility labels was obtainable (NOMAD Drive quota, ForestPersons gated).",
+  "LOOK ANGLE (not in the interface): the COCO RGB detector is near-blind to nadir/top-down persons: WiSARD field/snow nadir recall 1 %, above-canopy 7 %, trails 38 %, under-canopy oblique 72 % at 640 px. VisDrone (mostly oblique) sets sim_coeffs.rgb, so for above-canopy nadir RGB use the b0_site of wisard_vis_canopy / wisard_vis_open from site_spread, or better a nadir-fine-tuned detector. Thermal (fine-tuned on nadir/oblique HIT-UAV) shows no angle effect (extended.thermal.b_angle_deg ~ 0).",
+  "BLUR depends on target size: b_blur is an average over the fitted px distribution (RGB median 7.6 px, thermal 31 px). At RGB px ~19 (WiSARD trails/under canopy) blur hurts about twice as much as b_blur predicts (checks.rgb_blur_wisard_trail_under). extended.<mod>.b_blur_over_px gives the size-relative form if the sim can take it.",
+  "fa_per_look: thermal from AOS forest frames (30-35 m nadir, ~1100 m^2 per frame); RGB from all WiSARD wilderness frames at 640 px. Urban and open-field scenes have 5-7x more thermal false alarms (warm vehicles, equipment); WiSARD IR (1 flight, 73 frames) had 4.8 FP/frame at 0.25 and is not representative.",
+  "Single-group sites (wisard_vis_under, wisard_ir) have degenerate bootstrap CIs: treat their recall as one flight, not a population."
+ ]
+}

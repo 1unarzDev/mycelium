@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv*/
+venv/
+.env
+# data and run outputs stay out of git (see docs/DATA_PATHS.md)
+/data/
+/runs/
+worldpacks*/
+f1_products/
+f1_raw/
+g3b_sites/
+*.npy
+*.tif
+*.pbf
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.out
+.DS_Store

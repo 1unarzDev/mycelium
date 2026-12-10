@@ -1,0 +1,272 @@
+{
+"sha256": "856e6dd61d96eca1599f60b6fec22f05877aaec3f457dc12745729b158bef7f1",
+"shapes": {
+"canopy_h": [
+400,
+400
+],
+"dem": [
+400,
+400
+],
+"dist_drainage": [
+400,
+400
+],
+"dist_road": [
+400,
+400
+],
+"dist_trail": [
+400,
+400
+],
+"dist_water": [
+400,
+400
+],
+"in_canopy_h": [
+400,
+400
+],
+"in_dem": [
+400,
+400
+],
+"in_dist_drainage": [
+400,
+400
+],
+"in_dist_road": [
+400,
+400
+],
+"in_dist_trail": [
+400,
+400
+],
+"in_dist_water": [
+400,
+400
+],
+"in_lin_len": [
+400,
+400
+],
+"in_near_frac": [
+400,
+400
+],
+"in_prior": [
+400,
+400
+],
+"in_reg_area_m2": [
+1600
+],
+"in_reg_cx": [
+1600
+],
+"in_reg_cy": [
+1600
+],
+"in_reg_elev": [
+1600
+],
+"in_reg_lin_density_m_per_km2": [
+1600
+],
+"in_reg_p_rb_120": [
+1600
+],
+"in_reg_p_rb_120_bare": [
+1600
+],
+"in_reg_p_rb_120_canopybase": [
+1600
+],
+"in_reg_p_rb_60": [
+1600
+],
+"in_reg_p_rb_60_bare": [
+1600
+],
+"in_reg_p_rb_60_canopybase": [
+1600
+],
+"in_reg_p_rr_120": [
+1600,
+1600
+],
+"in_reg_p_rr_60": [
+1600,
+1600
+],
+"in_reg_pl_rb_120": [
+1600
+],
+"in_reg_pl_rb_120_bare": [
+1600
+],
+"in_reg_pl_rb_120_canopybase": [
+1600
+],
+"in_reg_pl_rb_60": [
+1600
+],
+"in_reg_pl_rb_60_bare": [
+1600
+],
+"in_reg_pl_rb_60_canopybase": [
+1600
+],
+"in_reg_pl_rr_120": [
+1600,
+1600
+],
+"in_reg_pl_rr_60": [
+1600,
+1600
+],
+"in_reg_prior": [
+1600
+],
+"in_reg_slope": [
+1600
+],
+"in_reg_tree_frac": [
+1600
+],
+"in_reg_water_frac": [
+1600
+],
+"in_slope": [
+400,
+400
+],
+"in_tree_frac": [
+400,
+400
+],
+"in_water": [
+400,
+400
+],
+"in_wc_class": [
+400,
+400
+],
+"inner_prior_mass": [],
+"licences_json": [],
+"lin_len": [
+400,
+400
+],
+"meta_json": [],
+"near_frac": [
+400,
+400
+],
+"prior": [
+400,
+400
+],
+"prior_out_of_tile_mass": [],
+"reg_area_m2": [
+1600
+],
+"reg_cx": [
+1600
+],
+"reg_cy": [
+1600
+],
+"reg_elev": [
+1600
+],
+"reg_lin_density_m_per_km2": [
+1600
+],
+"reg_p_rb_120": [
+1600
+],
+"reg_p_rb_120_bare": [
+1600
+],
+"reg_p_rb_120_canopybase": [
+1600
+],
+"reg_p_rb_60": [
+1600
+],
+"reg_p_rb_60_bare": [
+1600
+],
+"reg_p_rb_60_canopybase": [
+1600
+],
+"reg_p_rr_120": [
+1600,
+1600
+],
+"reg_p_rr_60": [
+1600,
+1600
+],
+"reg_pl_rb_120": [
+1600
+],
+"reg_pl_rb_120_bare": [
+1600
+],
+"reg_pl_rb_120_canopybase": [
+1600
+],
+"reg_pl_rb_60": [
+1600
+],
+"reg_pl_rb_60_bare": [
+1600
+],
+"reg_pl_rb_60_canopybase": [
+1600
+],
+"reg_pl_rr_120": [
+1600,
+1600
+],
+"reg_pl_rr_60": [
+1600,
+1600
+],
+"reg_prior": [
+1600
+],
+"reg_slope": [
+1600
+],
+"reg_tree_frac": [
+1600
+],
+"reg_water_frac": [
+1600
+],
+"slope": [
+400,
+400
+],
+"tree_frac": [
+400,
+400
+],
+"water": [
+400,
+400
+],
+"wc_class": [
+400,
+400
+]
+},
+"source": "worldpacks/E6b_joshuatree.npz (dev pack; heldout_validity DEV_REF, array set/shape reference, keys only)"
+}

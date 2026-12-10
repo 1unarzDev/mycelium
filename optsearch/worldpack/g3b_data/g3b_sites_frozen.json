@@ -1,0 +1,1042 @@
+{
+ "note": "G3b frozen site list (G3b.md section 3). IPP rule = D0076 as implemented in fetch.find_ipp and osm_extract.find_ipp (shas below); distance rule >= 50 km on RESOLVED IPPs; alternates in listed order.",
+ "code_sha256": {
+  "sites.py": "ec5071ad3d8ad36867f04af6b8211f968579e8ac3fea17a634d3a290facf09c6",
+  "fetch.py": "64ac80bc2a6e18e434154e673cbfce5de33e01a239b2e87b578493dc4abdd90d",
+  "osm_extract.py": "3d3bd36c1b67c6f3652489dc17ae7a1c52011fa7d194b4889f1097e18708bf34",
+  "build.py": "5f5a6fd4766fa000d3e8a7780847b903f84eb4ba105b716e001fd76afc8bf002",
+  "grid.py": "63395ac2340287284301b12f6ff1d01f93f59b8437e07879879e57f0bc5138df",
+  "linkmodel.py": "9f76ae53c5ec6fa1e37d1ae9c3e476228bdb139eb4bd69eba8db12d34a026c9c",
+  "heldout_validity.py": "c51469931f899e305c56d98345918f5ec646f803541353ec1bb27dad887c9cf3"
+ },
+ "excluded": {
+  "E1c_blueridge": "D0090: no named access point; replaced by E1j_greenmtns in slot B4.2"
+ },
+ "primaries": [
+  {
+   "id": "E1e_dollysods",
+   "cls": "E1",
+   "region": "Dolly Sods Wilderness, Monongahela NF, WV",
+   "approx": [
+    39.03,
+    -79.33
+   ],
+   "slot": "B2.1",
+   "why": "high Allegheny plateau, mixed hardwood/spruce and open heath; central Appalachian E1 north of E1b",
+   "geofabrik": [
+    "west-virginia",
+    "virginia",
+    "maryland"
+   ],
+   "ipp_provisional": {
+    "lat": 39.0262903,
+    "lon": -79.3164885,
+    "name": "Northland Loop Trailhead",
+    "osm_id": "n/8967233703",
+    "snap_m": 1237.9,
+    "kind": "trailhead",
+    "source": "west-virginia.osm.pbf"
+   }
+  },
+  {
+   "id": "E1f_mtrogers",
+   "cls": "E1",
+   "region": "Mount Rogers NRA / Grayson Highlands, VA",
+   "approx": [
+    36.634,
+    -81.507
+   ],
+   "slot": "B1.3",
+   "why": "highest Virginia ridge, hardwood/spruce-fir forest with open balds; southern Blue Ridge E1",
+   "geofabrik": [
+    "virginia",
+    "north-carolina",
+    "tennessee"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E1g_monadnock",
+   "cls": "E1",
+   "region": "Mount Monadnock, NH",
+   "approx": [
+    42.845,
+    -72.087
+   ],
+   "slot": "B4.4",
+   "why": "isolated New England monadnock in continuous mixed forest; E1 terrain unlike White Mountains relief",
+   "geofabrik": [
+    "new-hampshire",
+    "massachusetts"
+   ],
+   "ipp_provisional": {
+    "lat": 42.8455867,
+    "lon": -72.0889128,
+    "name": "Monadnock State Park Visitor Center",
+    "osm_id": "n/366495335",
+    "snap_m": 169.0,
+    "kind": "access",
+    "source": "new-hampshire.osm.pbf"
+   }
+  },
+  {
+   "id": "E1h_adirondack",
+   "cls": "E1",
+   "region": "Adirondack High Peaks, NY (Adirondak Loj)",
+   "approx": [
+    44.183,
+    -73.964
+   ],
+   "slot": "B2.4",
+   "why": "Adirondack High Peaks, dense northern hardwood/conifer valleys; northeastern E1 outside Appalachians",
+   "geofabrik": [
+    "new-york"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E1k_springer",
+   "cls": "E1",
+   "region": "Chattahoochee NF, GA (Springer Mountain)",
+   "approx": [
+    34.637,
+    -84.195
+   ],
+   "slot": "B1.2",
+   "why": "southern terminus of the Appalachian Trail, deciduous Chattahoochee forest; southernmost E1",
+   "geofabrik": [
+    "georgia"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E1m_allegheny",
+   "cls": "E1",
+   "region": "Allegheny NF, PA (Hearts Content)",
+   "approx": [
+    41.692,
+    -79.258
+   ],
+   "slot": "B3.7",
+   "why": "glaciated Allegheny plateau, old-growth hemlock/hardwood; low-relief E1 contrast",
+   "geofabrik": [
+    "pennsylvania"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E1n_cumberland",
+   "cls": "E1",
+   "region": "Cumberland Gap NHP, KY/VA",
+   "approx": [
+    36.604,
+    -83.693
+   ],
+   "slot": "B3.2",
+   "why": "Cumberland Mountain ridge and gap, mixed mesophytic forest; western Appalachian E1",
+   "geofabrik": [
+    "kentucky",
+    "virginia",
+    "tennessee"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E1j_greenmtns",
+   "cls": "E1",
+   "region": "Green Mountain NF, VT (Camel's Hump)",
+   "approx": [
+    44.317,
+    -72.886
+   ],
+   "slot": "B4.2",
+   "why": "Green Mountains ridge in continuous northern hardwood forest; replaces E1c (D0090)",
+   "geofabrik": [
+    "vermont"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E2e_baker",
+   "cls": "E2",
+   "region": "Mount Baker-Snoqualmie NF, WA (Heliotrope Ridge)",
+   "approx": [
+    48.803,
+    -121.894
+   ],
+   "slot": "B1.7",
+   "why": "Mount Baker west slope, old-growth conifer valley; northern Cascades E2 (west side)",
+   "geofabrik": [
+    "washington"
+   ],
+   "ipp_provisional": {
+    "lat": 48.8022384,
+    "lon": -121.8956744,
+    "name": "Heliotrope Ridge Trailhead",
+    "osm_id": "n/4939697885",
+    "snap_m": 149.0,
+    "kind": "trailhead",
+    "source": "washington.osm.pbf"
+   }
+  },
+  {
+   "id": "E2f_alpinelakes",
+   "cls": "E2",
+   "region": "Alpine Lakes Wilderness, WA (Snow Lake)",
+   "approx": [
+    47.445,
+    -121.423
+   ],
+   "slot": "B4.8",
+   "why": "Snoqualmie Pass conifer valleys and lakes; central Cascades E2",
+   "geofabrik": [
+    "washington"
+   ],
+   "ipp_provisional": {
+    "lat": 47.4454634,
+    "lon": -121.423505,
+    "name": "Snow Lake Trailhead",
+    "osm_id": "n/1744815110",
+    "snap_m": 64.0,
+    "kind": "trailhead",
+    "source": "washington.osm.pbf"
+   }
+  },
+  {
+   "id": "E2g_jefferson",
+   "cls": "E2",
+   "region": "Mount Jefferson Wilderness, OR (Pamelia Lake)",
+   "approx": [
+    44.656,
+    -121.89
+   ],
+   "slot": "B1.1",
+   "why": "Mount Jefferson west-side conifer valleys; Oregon Cascades E2",
+   "geofabrik": [
+    "oregon"
+   ],
+   "ipp_provisional": {
+    "lat": 44.6498432,
+    "lon": -121.9229728,
+    "name": "Minto Mountain Trailhead",
+    "osm_id": "n/6062953902",
+    "snap_m": 2696.6,
+    "kind": "access",
+    "source": "oregon.osm.pbf"
+   }
+  },
+  {
+   "id": "E2h_threesisters",
+   "cls": "E2",
+   "region": "Three Sisters Wilderness, OR (Green Lakes)",
+   "approx": [
+    44.029,
+    -121.736
+   ],
+   "slot": "B2.2",
+   "why": "Three Sisters east slope, drier mixed conifer and lava; Oregon Cascades E2 (east side)",
+   "geofabrik": [
+    "oregon"
+   ],
+   "ipp_provisional": {
+    "lat": 44.0300371,
+    "lon": -121.7352232,
+    "name": "Soda Creek",
+    "osm_id": "n/2826381600",
+    "snap_m": 131.0,
+    "kind": "trailhead",
+    "source": "oregon.osm.pbf"
+   }
+  },
+  {
+   "id": "E2i_lassen",
+   "cls": "E2",
+   "region": "Lassen Volcanic NP, CA",
+   "approx": [
+    40.47,
+    -121.46
+   ],
+   "slot": "B3.9",
+   "why": "Lassen volcanic conifer forest; southernmost Cascades E2",
+   "geofabrik": [
+    "norcal"
+   ],
+   "ipp_provisional": {
+    "lat": 40.4605169,
+    "lon": -121.4592349,
+    "name": "Kings Creek Falls Trailhead",
+    "osm_id": "n/5301614119",
+    "snap_m": 1056.5,
+    "kind": "trailhead",
+    "source": "norcal.osm.pbf"
+   }
+  },
+  {
+   "id": "E2j_yosemite",
+   "cls": "E2",
+   "region": "Yosemite Valley, CA (Happy Isles)",
+   "approx": [
+    37.732,
+    -119.558
+   ],
+   "slot": "B2.7",
+   "why": "Yosemite Valley, glacial granite valley with mixed conifer; Sierra Nevada E2",
+   "geofabrik": [
+    "norcal",
+    "socal"
+   ],
+   "ipp_provisional": {
+    "lat": 37.7328208,
+    "lon": -119.5577795,
+    "name": "Happy Isles Trailhead",
+    "osm_id": "n/1742208425",
+    "snap_m": 93.3,
+    "kind": "trailhead",
+    "source": "norcal.osm.pbf"
+   }
+  },
+  {
+   "id": "E2k_sawtooth",
+   "cls": "E2",
+   "region": "Sawtooth NRA, ID (Redfish Lake)",
+   "approx": [
+    44.144,
+    -114.916
+   ],
+   "slot": "B4.6",
+   "why": "Sawtooth glacial lake valleys, lodgepole/fir; northern Rockies E2",
+   "geofabrik": [
+    "idaho"
+   ],
+   "ipp_provisional": {
+    "lat": 44.1473763,
+    "lon": -114.9196776,
+    "name": "Redfish Trailhead",
+    "osm_id": "n/2640294699",
+    "snap_m": 476.5,
+    "kind": "trailhead",
+    "source": "idaho.osm.pbf"
+   }
+  },
+  {
+   "id": "E2l_desolation",
+   "cls": "E2",
+   "region": "Desolation Wilderness, CA (Eagle Falls, Lake Tahoe)",
+   "approx": [
+    38.952,
+    -120.113
+   ],
+   "slot": "B3.1",
+   "why": "Desolation Wilderness granite basins, sparse conifer; Sierra Nevada E2 (high, open)",
+   "geofabrik": [
+    "norcal",
+    "nevada"
+   ],
+   "ipp_provisional": {
+    "lat": 38.988904,
+    "lon": -120.098739,
+    "name": "Lighthouse Trail",
+    "osm_id": "n/4972926888",
+    "snap_m": 4284.7,
+    "kind": "trailhead",
+    "source": "norcal.osm.pbf"
+   }
+  },
+  {
+   "id": "E5e_grandcanyon",
+   "cls": "E5",
+   "region": "Grand Canyon NP South Rim, AZ (Bright Angel)",
+   "approx": [
+    36.057,
+    -112.144
+   ],
+   "slot": "B1.9",
+   "why": "Grand Canyon inner gorge from the South Rim; deep dry canyon E5 (expected dry, T=0)",
+   "geofabrik": [
+    "arizona"
+   ],
+   "ipp_provisional": {
+    "lat": 36.0572825,
+    "lon": -112.1436308,
+    "name": "Bright Angel Trailhead",
+    "osm_id": "n/3241200192",
+    "snap_m": 45.7,
+    "kind": "trailhead",
+    "source": "arizona.osm.pbf"
+   }
+  },
+  {
+   "id": "E5f_blackcanyon",
+   "cls": "E5",
+   "region": "Black Canyon of the Gunnison NP, CO",
+   "approx": [
+    38.575,
+    -107.724
+   ],
+   "slot": "B3.3",
+   "why": "Black Canyon of the Gunnison, sheer narrow gorge with pinyon/oak rims; E5 (dry rims)",
+   "geofabrik": [
+    "colorado"
+   ],
+   "ipp_provisional": {
+    "lat": 38.5738729,
+    "lon": -107.7233207,
+    "name": "Dragon Point Trailhead",
+    "osm_id": "n/13121965154",
+    "snap_m": 138.5,
+    "kind": "trailhead",
+    "source": "colorado.osm.pbf"
+   }
+  },
+  {
+   "id": "E5g_riogrande",
+   "cls": "E5",
+   "region": "Rio Grande del Norte NM, NM (Wild Rivers)",
+   "approx": [
+    36.681,
+    -105.68
+   ],
+   "slot": "B2.8",
+   "why": "Rio Grande Gorge on a sagebrush plateau; open river-canyon E5 (expected dry)",
+   "geofabrik": [
+    "new-mexico"
+   ],
+   "ipp_provisional": {
+    "lat": 36.6803546,
+    "lon": -105.6726514,
+    "name": "Wild Rivers Visitor Center",
+    "osm_id": "n/8826346920",
+    "snap_m": 659.2,
+    "kind": "access",
+    "source": "new-mexico.osm.pbf"
+   }
+  },
+  {
+   "id": "E5h_gila",
+   "cls": "E5",
+   "region": "Gila Wilderness, NM (Gila Cliff Dwellings)",
+   "approx": [
+    33.229,
+    -108.265
+   ],
+   "slot": "B3.8",
+   "why": "Gila River forks in ponderosa canyon country; forested-canyon E5 in the Southwest",
+   "geofabrik": [
+    "new-mexico"
+   ],
+   "ipp_provisional": {
+    "lat": 33.2294342,
+    "lon": -108.2649813,
+    "name": "Gila Cliff Dwellings Trailhead",
+    "osm_id": "n/2841094687",
+    "snap_m": 48.3,
+    "kind": "trailhead",
+    "source": "new-mexico.osm.pbf"
+   }
+  },
+  {
+   "id": "E5i_bigsouthfork",
+   "cls": "E5",
+   "region": "Big South Fork NRRA, KY (Blue Heron)",
+   "approx": [
+    36.67,
+    -84.548
+   ],
+   "slot": "B2.5",
+   "why": "Big South Fork sandstone gorge in Cumberland Plateau forest; wet forested E5",
+   "geofabrik": [
+    "kentucky",
+    "tennessee"
+   ],
+   "ipp_provisional": {
+    "lat": 36.7254056,
+    "lon": -84.5428804,
+    "name": "Yamacraw Day Use Area",
+    "osm_id": "n/2938159147",
+    "snap_m": 6177.7,
+    "kind": "access",
+    "source": "kentucky.osm.pbf"
+   }
+  },
+  {
+   "id": "E5j_rogue",
+   "cls": "E5",
+   "region": "Rogue River, OR (Grave Creek)",
+   "approx": [
+    42.646,
+    -123.589
+   ],
+   "slot": "B1.5",
+   "why": "Wild Rogue River canyon in mixed conifer/oak; wet forested Pacific E5",
+   "geofabrik": [
+    "oregon"
+   ],
+   "ipp_provisional": {
+    "lat": 42.6484966,
+    "lon": -123.5855301,
+    "name": "Rainie Falls Trailhead",
+    "osm_id": "n/9656781331",
+    "snap_m": 397.0,
+    "kind": "trailhead",
+    "source": "oregon.osm.pbf"
+   }
+  },
+  {
+   "id": "E5k_chelan",
+   "cls": "E5",
+   "region": "Lake Chelan NRA, WA (Chelan lakeshore)",
+   "approx": [
+    47.99,
+    -120.32
+   ],
+   "slot": "B4.5",
+   "why": "Lake Chelan fjord-like lakeshore, dry east-Cascades slopes; lake-shore E5",
+   "geofabrik": [
+    "washington"
+   ],
+   "ipp_provisional": {
+    "lat": 47.9871319,
+    "lon": -120.276251,
+    "name": "CCC Trailhead",
+    "osm_id": "n/14029085751",
+    "snap_m": 3271.4,
+    "kind": "trailhead",
+    "source": "washington.osm.pbf"
+   }
+  },
+  {
+   "id": "E5l_breaks",
+   "cls": "E5",
+   "region": "Breaks Interstate Park, KY/VA",
+   "approx": [
+    37.288,
+    -82.297
+   ],
+   "slot": "B4.9",
+   "why": "Russell Fork gorge in Appalachian Plateau forest; wet forested E5",
+   "geofabrik": [
+    "virginia",
+    "kentucky",
+    "west-virginia"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E6d_chiricahua",
+   "cls": "E6",
+   "region": "Chiricahua NM, AZ (Echo Canyon)",
+   "approx": [
+    32.012,
+    -109.33
+   ],
+   "slot": "B3.6",
+   "why": "Chiricahua rhyolite pinnacles, oak/pine sky island; E6 with partial tree cover",
+   "geofabrik": [
+    "arizona"
+   ],
+   "ipp_provisional": {
+    "lat": 32.0162503,
+    "lon": -109.3213,
+    "name": "Sugarloaf Trailhead",
+    "osm_id": "n/1677803718",
+    "snap_m": 946.7,
+    "kind": "trailhead",
+    "source": "arizona.osm.pbf"
+   }
+  },
+  {
+   "id": "E6e_sabino",
+   "cls": "E6",
+   "region": "Santa Catalina Mtns, AZ (Sabino Canyon)",
+   "approx": [
+    32.31,
+    -110.822
+   ],
+   "slot": "B4.7",
+   "why": "Sabino Canyon, Sonoran desert foothills of the Santa Catalinas; open E6",
+   "geofabrik": [
+    "arizona"
+   ],
+   "ipp_provisional": {
+    "lat": 32.3093616,
+    "lon": -110.822012,
+    "name": "Sabino Canyon Trailhead",
+    "osm_id": "n/1505717672",
+    "snap_m": 71.0,
+    "kind": "trailhead",
+    "source": "arizona.osm.pbf"
+   }
+  },
+  {
+   "id": "E6f_sandia",
+   "cls": "E6",
+   "region": "Sandia Mountains, NM (La Luz)",
+   "approx": [
+    35.219,
+    -106.481
+   ],
+   "slot": "B1.8",
+   "why": "Sandia west face, desert grassland to pinyon; E6 with steep relief",
+   "geofabrik": [
+    "new-mexico"
+   ],
+   "ipp_provisional": {
+    "lat": 35.2192585,
+    "lon": -106.4811407,
+    "name": "La Luz Trailhead",
+    "osm_id": "n/12748910050",
+    "snap_m": 31.5,
+    "kind": "trailhead",
+    "source": "new-mexico.osm.pbf"
+   }
+  },
+  {
+   "id": "E6g_anzaborrego",
+   "cls": "E6",
+   "region": "Anza-Borrego Desert SP, CA (Borrego Palm Canyon)",
+   "approx": [
+    33.271,
+    -116.418
+   ],
+   "slot": "B2.3",
+   "why": "Colorado Desert canyons and badlands; open E6",
+   "geofabrik": [
+    "socal"
+   ],
+   "ipp_provisional": {
+    "lat": 33.2480688,
+    "lon": -116.4060545,
+    "name": "Hellhold Canyon Trailhead",
+    "osm_id": "n/632184510",
+    "snap_m": 2781.2,
+    "kind": "trailhead",
+    "source": "socal.osm.pbf"
+   }
+  },
+  {
+   "id": "E6h_mojave",
+   "cls": "E6",
+   "region": "Mojave National Preserve, CA (Hole-in-the-Wall)",
+   "approx": [
+    35.042,
+    -115.395
+   ],
+   "slot": "B1.4",
+   "why": "Mojave volcanic mesas and Joshua-tree flats; open E6",
+   "geofabrik": [
+    "socal"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E6i_sedona",
+   "cls": "E6",
+   "region": "Red Rock-Secret Mountain, AZ (Sedona)",
+   "approx": [
+    34.87,
+    -111.76
+   ],
+   "slot": "B3.5",
+   "why": "Red-rock canyons with juniper/pinyon; E6 with partial tree cover",
+   "geofabrik": [
+    "arizona"
+   ],
+   "ipp_provisional": {
+    "lat": 34.8862742,
+    "lon": -111.7416684,
+    "name": "Wilson Mountain Trailhead",
+    "osm_id": "n/8433099947",
+    "snap_m": 2463.9,
+    "kind": "trailhead",
+    "source": "arizona.osm.pbf"
+   }
+  },
+  {
+   "id": "E6j_coloradonm",
+   "cls": "E6",
+   "region": "Colorado National Monument, CO",
+   "approx": [
+    39.1,
+    -108.73
+   ],
+   "slot": "B4.3",
+   "why": "sandstone canyons on the Uncompahgre Plateau edge, pinyon/juniper; E6",
+   "geofabrik": [
+    "colorado"
+   ],
+   "ipp_provisional": {
+    "lat": 39.1087376,
+    "lon": -108.7015017,
+    "name": "Lower Monument Canyon TH",
+    "osm_id": "n/3164838872",
+    "snap_m": 2644.0,
+    "kind": "trailhead",
+    "source": "colorado.osm.pbf"
+   }
+  },
+  {
+   "id": "E6k_steens",
+   "cls": "E6",
+   "region": "Steens Mountain, OR (Page Springs)",
+   "approx": [
+    42.802,
+    -118.867
+   ],
+   "slot": "B2.9",
+   "why": "Steens fault-block mountain over sagebrush steppe; open E6 in the northern Great Basin",
+   "geofabrik": [
+    "oregon"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E3a_longspeak",
+   "cls": "E3",
+   "region": "Rocky Mountain NP, CO (G3 extension, pack built, never run, no features)",
+   "approx": [
+    40.272,
+    -105.557
+   ],
+   "slot": "B3.4",
+   "why": "Rocky Mountain alpine (Twin Sisters/Longs Peak); G3 extension pack, never run",
+   "geofabrik": [
+    "colorado"
+   ],
+   "ipp_provisional": {
+    "lat": 40.3031323,
+    "lon": -105.5353962,
+    "name": "Twin Sisters Trailhead",
+    "snap_m": 3910.2,
+    "kind": "built pack",
+    "source": "raw/osm/E3a_longspeak/ipp.json"
+   }
+  },
+  {
+   "id": "E3c_whitney",
+   "cls": "E3",
+   "region": "Inyo NF, CA (Whitney Portal)",
+   "approx": [
+    36.587,
+    -118.24
+   ],
+   "slot": "B4.1",
+   "why": "Whitney Portal, eastern Sierra alpine; E3 south of E3b",
+   "geofabrik": [
+    "socal",
+    "norcal"
+   ],
+   "ipp_provisional": {
+    "lat": 36.5868781,
+    "lon": -118.2401401,
+    "name": "Whitney Portal Trailhead",
+    "osm_id": "n/88405285",
+    "snap_m": 18.4,
+    "kind": "trailhead",
+    "source": "norcal.osm.pbf"
+   }
+  },
+  {
+   "id": "E3d_maroonbells",
+   "cls": "E3",
+   "region": "Maroon Bells-Snowmass Wilderness, CO",
+   "approx": [
+    39.099,
+    -106.941
+   ],
+   "slot": "B1.6",
+   "why": "Elk Mountains alpine basins; central Colorado E3",
+   "geofabrik": [
+    "colorado"
+   ],
+   "ipp_provisional": null
+  },
+  {
+   "id": "E3e_sangre",
+   "cls": "E3",
+   "region": "Pecos Wilderness, NM (Winsor Trailhead)",
+   "approx": [
+    35.796,
+    -105.804
+   ],
+   "slot": "B2.6",
+   "why": "Pecos Wilderness, southern Rockies alpine; southernmost E3",
+   "geofabrik": [
+    "new-mexico"
+   ],
+   "ipp_provisional": {
+    "lat": 35.7982987,
+    "lon": -105.8334905,
+    "name": "Aspen Ranch",
+    "osm_id": "n/9707531428",
+    "snap_m": 2672.0,
+    "kind": "trailhead",
+    "source": "new-mexico.osm.pbf"
+   }
+  }
+ ],
+ "alternates": {
+  "E1": [
+   {
+    "id": "E1l_ouachita",
+    "region": "Ouachita / Ozark NF, AR (Mount Magazine)",
+    "approx": [
+     35.167,
+     -93.645
+    ],
+    "geofabrik": [
+     "arkansas"
+    ],
+    "ipp_provisional": null
+   },
+   {
+    "id": "E1q_katahdin",
+    "region": "Baxter State Park, ME (Roaring Brook)",
+    "approx": [
+     45.919,
+     -68.858
+    ],
+    "geofabrik": [
+     "maine"
+    ],
+    "ipp_provisional": null
+   }
+  ],
+  "E2": [
+   {
+    "id": "E2n_marble",
+    "region": "Marble Mountain Wilderness, CA (Lovers Camp)",
+    "approx": [
+     41.588,
+     -123.138
+    ],
+    "geofabrik": [
+     "norcal"
+    ],
+    "ipp_provisional": {
+     "lat": 41.616447,
+     "lon": -123.1825948,
+     "name": "Paradise Trailhead",
+     "osm_id": "n/4970892495",
+     "snap_m": 4873.9,
+     "kind": "trailhead",
+     "source": "norcal.osm.pbf"
+    }
+   },
+   {
+    "id": "E2q_sthelens",
+    "region": "Gifford Pinchot NF, WA (Lewis River)",
+    "approx": [
+     46.165,
+     -121.88
+    ],
+    "geofabrik": [
+     "washington"
+    ],
+    "ipp_provisional": {
+     "lat": 46.1652164,
+     "lon": -121.8731256,
+     "name": "Wright Meadows Trailhead",
+     "osm_id": "n/8017406712",
+     "snap_m": 530.0,
+     "kind": "access",
+     "source": "washington.osm.pbf"
+    }
+   },
+   {
+    "id": "E2p_ouray",
+    "region": "Uncompahgre NF, CO (Ouray)",
+    "approx": [
+     38.023,
+     -107.671
+    ],
+    "geofabrik": [
+     "colorado"
+    ],
+    "ipp_provisional": {
+     "lat": 38.0249001,
+     "lon": -107.6667911,
+     "name": "8th Avenue",
+     "osm_id": "n/5197874629",
+     "snap_m": 424.9,
+     "kind": "trailhead",
+     "source": "colorado.osm.pbf"
+    }
+   }
+  ],
+  "E5": [
+   {
+    "id": "E5m_kern",
+    "region": "Kern River Canyon, CA",
+    "approx": [
+     35.7,
+     -118.45
+    ],
+    "geofabrik": [
+     "socal",
+     "norcal"
+    ],
+    "ipp_provisional": null
+   },
+   {
+    "id": "E5p_deschutes",
+    "region": "Lower Deschutes River, OR (Macks Canyon)",
+    "approx": [
+     45.36,
+     -120.88
+    ],
+    "geofabrik": [
+     "oregon"
+    ],
+    "ipp_provisional": null
+   },
+   {
+    "id": "E5n_pinecreek",
+    "region": "Pine Creek Gorge, PA",
+    "approx": [
+     41.699,
+     -77.428
+    ],
+    "geofabrik": [
+     "pennsylvania"
+    ],
+    "ipp_provisional": null
+   }
+  ],
+  "E6": [
+   {
+    "id": "E6l_deathvalley",
+    "region": "Death Valley NP, CA (Golden Canyon)",
+    "approx": [
+     36.421,
+     -116.847
+    ],
+    "geofabrik": [
+     "socal",
+     "norcal"
+    ],
+    "ipp_provisional": {
+     "lat": 36.4207615,
+     "lon": -116.846561,
+     "name": "Golden Canyon Trailhead",
+     "osm_id": "n/6959658377",
+     "snap_m": 47.4,
+     "kind": "trailhead",
+     "source": "norcal.osm.pbf"
+    }
+   },
+   {
+    "id": "E6p_picacho",
+    "region": "Picacho Peak SP, AZ",
+    "approx": [
+     32.646,
+     -111.401
+    ],
+    "geofabrik": [
+     "arizona"
+    ],
+    "ipp_provisional": {
+     "lat": 32.6426751,
+     "lon": -111.4024776,
+     "name": "Picacho Peak Trailhead",
+     "osm_id": "n/5917112134",
+     "snap_m": 394.7,
+     "kind": "trailhead",
+     "source": "arizona.osm.pbf"
+    }
+   },
+   {
+    "id": "E6n_bigbend",
+    "region": "Big Bend NP, TX (Chisos Basin)",
+    "approx": [
+     29.27,
+     -103.3
+    ],
+    "geofabrik": [
+     "texas"
+    ],
+    "ipp_provisional": null
+   }
+  ],
+  "E3": [
+   {
+    "id": "E3f_guanella",
+    "region": "Mount Evans Wilderness, CO (Guanella Pass)",
+    "approx": [
+     39.596,
+     -105.711
+    ],
+    "geofabrik": [
+     "colorado"
+    ],
+    "ipp_provisional": {
+     "lat": 39.587879,
+     "lon": -105.642546,
+     "name": "Mount Blue Sky Summit Trailhead",
+     "osm_id": "n/8904558252",
+     "snap_m": 5934.7,
+     "kind": "trailhead",
+     "source": "colorado.osm.pbf"
+    }
+   },
+   {
+    "id": "E3i_uinta",
+    "region": "High Uintas Wilderness, UT (Highline)",
+    "approx": [
+     40.727,
+     -110.864
+    ],
+    "geofabrik": [
+     "utah"
+    ],
+    "ipp_provisional": null
+   }
+  ]
+ },
+ "run_order_blocks": [
+  [
+   "E2g_jefferson",
+   "E1k_springer",
+   "E1f_mtrogers",
+   "E6h_mojave",
+   "E5j_rogue",
+   "E3d_maroonbells",
+   "E2e_baker",
+   "E6f_sandia",
+   "E5e_grandcanyon"
+  ],
+  [
+   "E1e_dollysods",
+   "E2h_threesisters",
+   "E6g_anzaborrego",
+   "E1h_adirondack",
+   "E5i_bigsouthfork",
+   "E3e_sangre",
+   "E2j_yosemite",
+   "E5g_riogrande",
+   "E6k_steens"
+  ],
+  [
+   "E2l_desolation",
+   "E1n_cumberland",
+   "E5f_blackcanyon",
+   "E3a_longspeak",
+   "E6i_sedona",
+   "E6d_chiricahua",
+   "E1m_allegheny",
+   "E5h_gila",
+   "E2i_lassen"
+  ],
+  [
+   "E3c_whitney",
+   "E1j_greenmtns",
+   "E6j_coloradonm",
+   "E1g_monadnock",
+   "E5k_chelan",
+   "E2k_sawtooth",
+   "E6e_sabino",
+   "E2f_alpinelakes",
+   "E5l_breaks"
+  ]
+ ],
+ "seed": 20261203
+}
